@@ -1367,7 +1367,7 @@
    "pagetitle": "GLM 5.3 Flash on 3x 8 GB",
    "page": "GLM 5.3 Flash on 3x 8 GB",
    "model": "GLM-5.3-Flash (320B MoE, 18B active)",
-   "quant": "W4A16, about 4.3 bpw, 163 GiB on disk",
+   "quant": "W4A16, about 4.3 bpw, 163 GiB on disk (about 169 GiB plus a 2.18 GiB DFlash2 drafter as restated on 2026-11-13; see Steps)",
    "engine": "Morrowmake/vllm-cmp170hx (via the glm53-flash-cmp170hx-recipe)",
    "engine_version": "not stated",
    "cards": "8 GB",
