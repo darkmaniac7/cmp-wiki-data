@@ -16,7 +16,7 @@
   "source"
  ],
  "keys": "Row keys match the names in \"fields\" (underscores, for example decode_tps). The older spelling with a space (\"decode tps\") is kept in every row with the same value, so existing readers keep working.",
- "count": 11,
+ "count": 13,
  "rows": [
   {
    "pagetitle": "Driver unlock",
@@ -139,6 +139,21 @@
    "steps page": "PCIe Gen3 on the 10 GB card"
   },
   {
+   "pagetitle": "PCIe Gen4 on the 10 GB card",
+   "page": "PCIe Gen4 on the 10 GB card",
+   "unlocks": "PCIe Gen4 x4 link (10 GB card)",
+   "driver_version": "nvidia-open 615.71.09 (cmpunlocker, 10gb profile)",
+   "unlock_build": "170hx_tips Gen3 route (Variant B) + lab Gen4 patch + runtime PHY init",
+   "variant": "10 GB",
+   "steps_page": "PCIe Gen4 on the 10 GB card",
+   "download": "",
+   "status": "Reported",
+   "source": "lab notes",
+   "driver version": "nvidia-open 615.71.09 (cmpunlocker, 10gb profile)",
+   "unlock build": "170hx_tips Gen3 route (Variant B) + lab Gen4 patch + runtime PHY init",
+   "steps page": "PCIe Gen4 on the 10 GB card"
+  },
+  {
    "pagetitle": "PCIe x16 capacitor mod",
    "page": "PCIe x16 capacitor mod",
    "unlocks": "PCIe x16 link width (capacitor mod)",
@@ -182,6 +197,21 @@
    "driver version": "cmpunlocker-patched driver, or stock nvidia-open 610+",
    "unlock build": "lixiangwuxian/170hx-rir-tool",
    "steps page": "RIR fuse burn"
+  },
+  {
+   "pagetitle": "SW-IFF unlock on the 10 GB card",
+   "page": "SW-IFF unlock on the 10 GB card",
+   "unlocks": "Extra SMs on the 10 GB card: SW-IFF, then an FF burn",
+   "driver_version": "nvidia-open 615.71.09 (cmpunlocker, 10gb profile)",
+   "unlock_build": "170hx-rir-tool (gate) + iff_apply.py (SW-IFF) + cmp170hx-ffcalc burntool, patched (FF)",
+   "variant": "10 GB",
+   "steps_page": "SW-IFF unlock on the 10 GB card",
+   "download": "",
+   "status": "Reported",
+   "source": "lab notes",
+   "driver version": "nvidia-open 615.71.09 (cmpunlocker, 10gb profile)",
+   "unlock build": "170hx-rir-tool (gate) + iff_apply.py (SW-IFF) + cmp170hx-ffcalc burntool, patched (FF)",
+   "steps page": "SW-IFF unlock on the 10 GB card"
   }
  ]
 }

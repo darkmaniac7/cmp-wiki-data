@@ -88,7 +88,7 @@
   {
    "table": "Unlocks",
    "url": "https://cmp.wiki/data/Unlocks.json",
-   "count": 11,
+   "count": 13,
    "fields": [
     "pagetitle",
     "page",
