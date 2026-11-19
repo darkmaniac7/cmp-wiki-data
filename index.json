@@ -73,7 +73,7 @@
   {
    "table": "Confirmation",
    "url": "https://cmp.wiki/data/Confirmation.json",
-   "count": 65,
+   "count": 77,
    "fields": [
     "pagetitle",
     "page",

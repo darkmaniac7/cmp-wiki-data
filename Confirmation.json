@@ -14,8 +14,56 @@
   "notes"
  ],
  "keys": "Row keys match the names in \"fields\" (underscores, for example decode_tps). The older spelling with a space (\"decode tps\") is kept in every row with the same value, so existing readers keep working.",
- "count": 65,
+ "count": 77,
  "rows": [
+  {
+   "pagetitle": "8 GB compute and HBM: limits and open questions/Confirmation 1",
+   "page": "8 GB compute and HBM: limits and open questions",
+   "confirmed_by": ".shakdiesel",
+   "date": "2026-11-17",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "124 SMs after his FF burn; cmpunlocker showed 64 GB until he changed its frame geometry, then a result screenshot (no memory figure in text)",
+   "notes": "Glitched (\"finally i'm in goldilocks\"), burned and read 124 SMs on his card, then fixed cmpunlocker's frame geometry for the memory; the wiring was the hard part. '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572063891725221999 @.shakdiesel],&#32;2026-11-17</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572070607447789580 @.shakdiesel],&#32;2026-11-17</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572088459022041179 @.shakdiesel],&#32;2026-11-17</span><br />'\"`UNIQ--templatestyles-0000000D-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572091742943977608 @.shakdiesel],&#32;2026-11-17</span><br />'\"`UNIQ--templatestyles-0000000E-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572093941614911590 @.shakdiesel],&#32;2026-11-17</span>",
+   "date__precision": "1",
+   "confirmed by": ".shakdiesel"
+  },
+  {
+   "pagetitle": "8 GB compute and HBM: limits and open questions/Confirmation 2",
+   "page": "8 GB compute and HBM: limits and open questions",
+   "confirmed_by": "jonathanyjoerrington",
+   "date": "2026-11-17",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "126 of 126 target SMs covered in a 60 s per-SM stress test, 276 launches",
+   "notes": "His burned 8 GB card, read without cmpunlocker, passed @samuel_hayden.'s per-SM FP32 stress test (\"covered 126/126 target SMs\", \"All good\"). '\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572280022511915081 @jonathanyjoerrington],&#32;2026-11-17</span><br />'\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572349889537646653 @jonathanyjoerrington],&#32;2026-11-17</span>",
+   "date__precision": "1",
+   "confirmed by": "jonathanyjoerrington"
+  },
+  {
+   "pagetitle": "8 GB compute and HBM: limits and open questions/Confirmation 3",
+   "page": "8 GB compute and HBM: limits and open questions",
+   "confirmed_by": "zanooda",
+   "date": "2026-11-17",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "112 SMs, memtest passes, PCIe Gen4 works",
+   "notes": "\"it really works\", \"memtest passes, pcie gen4 works\", 112 SMs. '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1572373014987940003 @zanooda],&#32;2026-11-17</span><br />'\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1572373050618290228 @zanooda],&#32;2026-11-17</span><br />'\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1572374332674412685 @zanooda],&#32;2026-11-17</span>",
+   "date__precision": "1",
+   "confirmed by": "zanooda"
+  },
+  {
+   "pagetitle": "8 GB compute and HBM: limits and open questions/Confirmation 4",
+   "page": "8 GB compute and HBM: limits and open questions",
+   "confirmed_by": "killred",
+   "date": "2026-11-18",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "two cards; screenshots only, no figures in text",
+   "notes": "Reached the glitch state on his first card on 2026-11-18 and wrote \"Worked for my second cards\" with a screenshot; the step after the glitch is automated with his own tooling, not posted. '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1572554138804424745 @killred],&#32;2026-11-18</span><br />'\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1572607141657972818 @killred],&#32;2026-11-18</span><br />'\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1572607207285989458 @killred],&#32;2026-11-18</span>",
+   "date__precision": "1",
+   "confirmed by": "killred"
+  },
   {
    "pagetitle": "Buying/Confirmation 1",
    "page": "Buying",
@@ -317,6 +365,30 @@
    "confirmed by": "ghostinthedatacenter_87281"
   },
   {
+   "pagetitle": "Fuses and floorsweep maps/Confirmation 1",
+   "page": "Fuses and floorsweep maps",
+   "confirmed_by": "gk_hun",
+   "date": "2026-07-24",
+   "cards": "10 GB",
+   "result": "Reproduced",
+   "numbers": "10 GB card: 5 GPCs, 35 TPCs, 70 SMs at the fuse floor",
+   "notes": "Ran @scallion_9883's read-only ga100_topology_report.py ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1527286633643380797/1530229929948614800 @scallion_9883],&#32;2026-07-24&#32;(CMP 170hx Clean Room Discussion server)</span>) on a 10 GB card, July topology dumps: 5 active GPCs, 35 TPCs and 70 SMs, the card at its fuse floor, no defective GPC. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1527286633643380797/1530248014906789958 @gk_hun],&#32;2026-07-24&#32;(CMP 170hx Clean Room Discussion server)</span>",
+   "date__precision": "1",
+   "confirmed by": "gk_hun"
+  },
+  {
+   "pagetitle": "Fuses and floorsweep maps/Confirmation 2",
+   "page": "Fuses and floorsweep maps",
+   "confirmed_by": "newman_08462",
+   "date": "2026-07-24",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "8 GB card: 5 GPCs, 35 TPCs, 70 SMs at the fuse floor",
+   "notes": "Ran @scallion_9883's read-only ga100_topology_report.py ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1527286633643380797/1530229929948614800 @scallion_9883],&#32;2026-07-24&#32;(CMP 170hx Clean Room Discussion server)</span>) on an 8 GB card, July topology dumps: 5 active GPCs, 35 TPCs and 70 SMs, the card at its fuse floor, no defective GPC. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1527286633643380797/1530248443090567269 @newman_08462],&#32;2026-07-24&#32;(CMP 170hx Clean Room Discussion server)</span>",
+   "date__precision": "1",
+   "confirmed by": "newman_08462"
+  },
+  {
    "pagetitle": "Gen2 link retrain/Confirmation 1",
    "page": "Gen2 link retrain",
    "confirmed_by": "gmzombie",
@@ -507,6 +579,42 @@
    "notes": "P2P works on his own H12D-8D: \"I can confirm I got p2p working on my H12-8D\". No figures posted. '\"`UNIQ--templatestyles-00000004-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534370835220004885/1567963288409743391 @68x0],&#32;2026-11-05</span>",
    "date__precision": "1",
    "confirmed by": "68x0"
+  },
+  {
+   "pagetitle": "Llama.cpp on CMP cards/Confirmation 1",
+   "page": "llama.cpp on CMP cards",
+   "confirmed_by": "ju5t5omedude",
+   "date": "2026-07-20",
+   "cards": "",
+   "result": "Partly reproduced",
+   "numbers": "3333 on a 7B (quant and test not stated), against 3106 tok/s prompt processing and 158 tok/s generation",
+   "notes": "Concerns the scoreboard entry: @m3gagluk posted 3106/158 on the standard llama-2 7B Q4 test on a compute-unlocked card ('\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1526999312515727360/1528716471126200400 @m3gagluk],&#32;2026-07-20&#32;(CMP 170hx Clean Room Discussion server)</span>). ju5t5omedude answered \"What model? I get 3333 on 7b\"; he did not give the quant, the test or the generation figure. '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1526999312515727360/1528724745930149908 @ju5t5omedude],&#32;2026-07-20&#32;(CMP 170hx Clean Room Discussion server)</span>",
+   "date__precision": "1",
+   "confirmed by": "ju5t5omedude"
+  },
+  {
+   "pagetitle": "Memory unlock on the 10 GB card/Confirmation 1",
+   "page": "Memory unlock on the 10 GB card",
+   "confirmed_by": "mbelli",
+   "date": "2026-11-17",
+   "cards": "10 GB",
+   "result": "Reproduced",
+   "numbers": "two 10 GB cards unlocked to 48 GB",
+   "notes": "Mbelli, on the CMP 170hx Clean Room Discussion server, has unlocked two 10 GB cards to 48 GB; he thinks more than 48 GB would need a Samsung-specific initialization. '\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1524508154900254840/1572272159605399704 @mbelli],&#32;2026-11-17&#32;(CMP 170hx Clean Room Discussion server)</span>",
+   "date__precision": "1",
+   "confirmed by": "mbelli"
+  },
+  {
+   "pagetitle": "P-states and idle power/Confirmation 1",
+   "page": "P-states and idle power",
+   "confirmed_by": "cmdrwaka324",
+   "date": "2026-11-18",
+   "cards": "",
+   "result": "Partly reproduced",
+   "numbers": "about 20 W saved per card with P8 on gpu-unlock 3.0.0-beta (no absolute idle figure)",
+   "notes": "Confirms in part the gpu-unlock 3.0.0-beta idle result (about 23 W idle, first reported by @zagitta '\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1527286633643380797/1568735891596382301 @zagitta],&#32;2026-11-07&#32;(CMP 170hx Clean Room Discussion server)</span>): on the 3.0.0-beta, P8 is \"Saving something like 20w per card\" on cards that spend much of their time idle, and it coexists with RTX 3090s in the same box. '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1527286633643380797/1572633516238307404 @cmdrwaka324],&#32;2026-11-18&#32;(CMP 170hx Clean Room Discussion server)</span>",
+   "date__precision": "1",
+   "confirmed by": "cmdrwaka324"
   },
   {
    "pagetitle": "P2P/Confirmation 1",
@@ -747,6 +855,42 @@
    "notes": "Confirms NDIV 70 as a working HBM clock (first reported by @alanoo '\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1559862818432618529 @alanoo],&#32;2026-10-14</span>); Hynix memory usually goes from 54 to 68 to 70. '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1559240995684483074 @wakeupmbrc1],&#32;2026-10-12</span>",
    "date__precision": "1",
    "confirmed by": "wakeupmbrc1"
+  },
+  {
+   "pagetitle": "Undervolting and power limits/Confirmation 4",
+   "page": "Undervolting and power limits",
+   "confirmed_by": "bigptoughneigh",
+   "date": "2026-07-24",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "same 1695 MHz and 1728 MHz ceilings; the 1470 MHz cap not tested by him",
+   "notes": "Confirms the clock ceilings @jimtjames read on VBIOS 92.00.6D.00.0A (1695 MHz graphics and SM, 1728 MHz memory) '\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1527286633643380797/1530282817932754984 @jimtjames],&#32;2026-07-24&#32;(CMP 170hx Clean Room Discussion server)</span>: \"I'm seeing the same 1695 and 1728 (432*4)\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1527286633643380797/1530283159885975655 @bigptoughneigh],&#32;2026-07-24&#32;(CMP 170hx Clean Room Discussion server)</span>",
+   "date__precision": "1",
+   "confirmed by": "bigptoughneigh"
+  },
+  {
+   "pagetitle": "Unlock without bricking/Confirmation 1",
+   "page": "Unlock without bricking",
+   "confirmed_by": "mbelli",
+   "date": "2026-11-17",
+   "cards": "10 GB",
+   "result": "Reproduced",
+   "numbers": "two 10 GB cards unlocked to 48 GB",
+   "notes": "Confirms the 48 GB reported on a gate-burned 10 GB card by @_orrorin ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1527286633643380797/1562446333682389124 @_orrorin],&#32;2026-10-21&#32;(CMP 170hx Clean Room Discussion server)</span>) under 40 GiB against 48 GiB: \"I've unlocked 2-10gb cards to 48gb too.\" More memory, he thinks, would need a Samsung-specific initialisation. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1524508154900254840/1572272159605399704 @mbelli],&#32;2026-11-17&#32;(CMP 170hx Clean Room Discussion server)</span>",
+   "date__precision": "1",
+   "confirmed by": "mbelli"
+  },
+  {
+   "pagetitle": "Unlock without bricking/Confirmation 2",
+   "page": "Unlock without bricking",
+   "confirmed_by": "68x0",
+   "date": "2026-11-16",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "read errors with the NVIDIA driver loaded",
+   "notes": "Confirms @killred's note that an FF dump needs the card with no NVIDIA driver loaded ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1571678008782360730 @killred],&#32;2026-11-16</span>): \"Yeah, ran into read errors when drivers were loaded\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1571680103304396883 @68x0],&#32;2026-11-16</span>",
+   "date__precision": "1",
+   "confirmed by": "68x0"
   },
   {
    "pagetitle": "Water cooling/Confirmation 1",
