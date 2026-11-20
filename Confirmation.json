@@ -14,7 +14,7 @@
   "notes"
  ],
  "keys": "Row keys match the names in \"fields\" (underscores, for example decode_tps). The older spelling with a space (\"decode tps\") is kept in every row with the same value, so existing readers keep working.",
- "count": 77,
+ "count": 83,
  "rows": [
   {
    "pagetitle": "8 GB compute and HBM: limits and open questions/Confirmation 1",
@@ -891,6 +891,78 @@
    "notes": "Confirms @killred's note that an FF dump needs the card with no NVIDIA driver loaded ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1571678008782360730 @killred],&#32;2026-11-16</span>): \"Yeah, ran into read errors when drivers were loaded\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1571680103304396883 @68x0],&#32;2026-11-16</span>",
    "date__precision": "1",
    "confirmed by": "68x0"
+  },
+  {
+   "pagetitle": "Unlock without bricking/Confirmation 3",
+   "page": "Unlock without bricking",
+   "confirmed_by": "killred",
+   "date": "2026-11-19",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "1 of 4 cards: DSOV 0 only ever came with CRC 0x00",
+   "notes": "Confirms the cards that will not reach Goldilocks under Temperature, settings and attempts, first reported by @fouvy. ('\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572657499562049680 @fouvy.],&#32;2026-11-18</span>): \"Also one of my card seems can never get into goldilocks\", \"dsov=0 always comes with crc=0x00\"; the same Pico worked on his other three cards. '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1572969260408635393 @killred],&#32;2026-11-19</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1572969388347359404 @killred],&#32;2026-11-19</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1572971830938050651 @killred],&#32;2026-11-19</span>",
+   "date__precision": "1",
+   "confirmed by": "killred"
+  },
+  {
+   "pagetitle": "Unlock without bricking/Confirmation 4",
+   "page": "Unlock without bricking",
+   "confirmed_by": "zanooda",
+   "date": "2026-11-19",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "1 of 2 cards: DSOV 0 only with a bad CRC, or DSOV 1",
+   "notes": "Confirms the cards that will not reach Goldilocks under Temperature, settings and attempts, first reported by @fouvy. ('\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572657499562049680 @fouvy.],&#32;2026-11-18</span>): his first card went into Goldilocks without issues, the next one did not; with the pulses checked on NVVDD, \"i either get dsov=0 with bad CRC or dsov=1 only\". '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572892564389109801 @zanooda],&#32;2026-11-19</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1573074313014284319 @zanooda],&#32;2026-11-19</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1573075039333523580 @zanooda],&#32;2026-11-19</span>",
+   "date__precision": "1",
+   "confirmed by": "zanooda"
+  },
+  {
+   "pagetitle": "Unlock without bricking/Confirmation 5",
+   "page": "Unlock without bricking",
+   "confirmed_by": "furygrim",
+   "date": "2026-11-19",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "1 of 3 cards: no DSOV 0 with CRC 0x55",
+   "notes": "Confirms the cards that will not reach Goldilocks under Temperature, settings and attempts, first reported by @fouvy. ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572657499562049680 @fouvy.],&#32;2026-11-18</span>): two of his cards went through without issues, the third gave \"not a single dsov=0 crc=0x55\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1573063471732494357 @furygrim],&#32;2026-11-19</span>",
+   "date__precision": "1",
+   "confirmed by": "furygrim"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 1",
+   "page": "Voltage-glitch unlock (GA100VFI)",
+   "confirmed_by": "killred",
+   "date": "2026-11-19",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "1 of 4 cards: DSOV 0 only ever came with CRC 0x00",
+   "notes": "Confirms the cards that do not reach Goldilocks, first reported by @fouvy. ('\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572657499562049680 @fouvy.],&#32;2026-11-18</span>): \"Also one of my card seems can never get into goldilocks\", \"dsov=0 always comes with crc=0x00\"; the same Pico worked on his other three cards. '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1572969260408635393 @killred],&#32;2026-11-19</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1572969388347359404 @killred],&#32;2026-11-19</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1572971830938050651 @killred],&#32;2026-11-19</span>",
+   "date__precision": "1",
+   "confirmed by": "killred"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 2",
+   "page": "Voltage-glitch unlock (GA100VFI)",
+   "confirmed_by": "zanooda",
+   "date": "2026-11-19",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "1 of 2 cards: DSOV 0 only with a bad CRC, or DSOV 1",
+   "notes": "Confirms the cards that do not reach Goldilocks, first reported by @fouvy. ('\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572657499562049680 @fouvy.],&#32;2026-11-18</span>): his first card went into Goldilocks without issues, the next one did not; with the pulses checked on NVVDD, \"i either get dsov=0 with bad CRC or dsov=1 only\". On 11-20 he reached Goldilocks with a v_dip then delay sweep, on which card is not stated. '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572892564389109801 @zanooda],&#32;2026-11-19</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1573074313014284319 @zanooda],&#32;2026-11-19</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1573075039333523580 @zanooda],&#32;2026-11-19</span>",
+   "date__precision": "1",
+   "confirmed by": "zanooda"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 3",
+   "page": "Voltage-glitch unlock (GA100VFI)",
+   "confirmed_by": "furygrim",
+   "date": "2026-11-19",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "1 of 3 cards: not a single DSOV 0 with CRC 0x55",
+   "notes": "Confirms the cards that do not reach Goldilocks, first reported by @fouvy. ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572657499562049680 @fouvy.],&#32;2026-11-18</span>): two of his cards were done without issues, the third \"can’t get a hit, not a single dsov=0 crc=0x55\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1573063471732494357 @furygrim],&#32;2026-11-19</span>",
+   "date__precision": "1",
+   "confirmed by": "furygrim"
   },
   {
    "pagetitle": "Water cooling/Confirmation 1",
