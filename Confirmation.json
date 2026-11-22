@@ -14,7 +14,7 @@
   "notes"
  ],
  "keys": "Row keys match the names in \"fields\" (underscores, for example decode_tps). The older spelling with a space (\"decode tps\") is kept in every row with the same value, so existing readers keep working.",
- "count": 83,
+ "count": 91,
  "rows": [
   {
    "pagetitle": "8 GB compute and HBM: limits and open questions/Confirmation 1",
@@ -437,6 +437,18 @@
    "confirmed by": "danske1"
   },
   {
+   "pagetitle": "GLM 5.3 Flash on 2x 8 GB (AlexBrandes vLLM EXL3 PP2)/Confirmation 1",
+   "page": "GLM 5.3 Flash on 2x 8 GB (AlexBrandes vLLM EXL3 PP2)",
+   "confirmed_by": "fallengod9962",
+   "date": "2026-11-20",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "standalone generation 55-67 % faster than the previous version on two cards unlocked to 80 GB; mixed load: streaming 44.3 to 31.7 tok/s during a cold 98K-token prefill, time to first token 47.25 to 17.02 s; no absolute single-request decode posted",
+   "notes": "Partly reproduces the Q4NX version announced by @alexbrandes with his README numbers. '\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1572775540643991743 @alexbrandes],&#32;2026-11-19</span> The second owner posted relative figures from his own runs (his previous deployment had a local prefill time-sharing patch). '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1573414312515735555 @fallengod9962],&#32;2026-11-20</span>",
+   "date__precision": "1",
+   "confirmed by": "fallengod9962"
+  },
+  {
    "pagetitle": "GLM 5.3 Flash on 2x 8 GB (ExLlamaV3 layer split)/Confirmation 1",
    "page": "GLM 5.3 Flash on 2x 8 GB (ExLlamaV3 layer split)",
    "confirmed_by": "nestaa51",
@@ -651,6 +663,18 @@
    "notes": "Amogh documented x4 to x16 first (170th Street, April 2026); anon33anon reproduced it on his own cards. '\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534370835220004885/1560084461008461875 @anon33anon],&#32;2026-10-15</span><br />'\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534370835220004885/1560221482720825405 @anon33anon],&#32;2026-10-15</span>",
    "date__precision": "1",
    "confirmed by": "anon33anon"
+  },
+  {
+   "pagetitle": "PCIe x16 capacitor mod/Confirmation 2",
+   "page": "PCIe x16 capacitor mod",
+   "confirmed_by": "zanooda",
+   "date": "2026-11-22",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "2 of 8 cards: x16 at Gen2, x8 at Gen4 after the unlock; fixed by re-soldering the caps",
+   "notes": "Confirms the report by @jasonxoc that a cap-modded card tested at Gen2 x16 ran at Gen4 x8 after the glitch. '\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1573983766227976273 @jasonxoc],&#32;2026-11-22</span> @zanooda had the same on two of his eight cards and fixed the soldering. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1573984077218979921 @zanooda],&#32;2026-11-22</span>",
+   "date__precision": "1",
+   "confirmed by": "zanooda"
   },
   {
    "pagetitle": "Power supplies and cabling/Confirmation 1",
@@ -929,6 +953,18 @@
    "confirmed by": "furygrim"
   },
   {
+   "pagetitle": "Unlock without bricking/Confirmation 6",
+   "page": "Unlock without bricking",
+   "confirmed_by": "stsoftware_88487",
+   "date": "2026-11-20",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "bit-5 rows burned to 0xffffffff, then new FF records; card back at 80 GB and 126 SMs",
+   "notes": "Confirms the restore under Do not do these, first reported by @port00 ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1572516592045006908 @port00],&#32;2026-11-18</span>): a card stuck by a word with bit 5 set in its FF rows, brought back by burning that row to all ones and then appending new FF records. On the clean room server @stsoftware_88487 did the same on his half-word-burn card after reaching Goldilocks at vd=358, pw=201, gap=149 on an X99 host, with 5 seconds between attempts: \"I invalidated broken rows with bit5=1 with 0xffffffff and burned all other useful rows as FF records. 80gb+126SM is here\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1573315459980337202 @stsoftware_88487],&#32;2026-11-20&#32;(CMP 170hx Clean Room Discussion server)</span>",
+   "date__precision": "1",
+   "confirmed by": "stsoftware_88487"
+  },
+  {
    "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 1",
    "page": "Voltage-glitch unlock (GA100VFI)",
    "confirmed_by": "killred",
@@ -963,6 +999,66 @@
    "notes": "Confirms the cards that do not reach Goldilocks, first reported by @fouvy. ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572657499562049680 @fouvy.],&#32;2026-11-18</span>): two of his cards were done without issues, the third \"can’t get a hit, not a single dsov=0 crc=0x55\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1573063471732494357 @furygrim],&#32;2026-11-19</span>",
    "date__precision": "1",
    "confirmed by": "furygrim"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 4",
+   "page": "Voltage-glitch unlock (GA100VFI)",
+   "confirmed_by": "killred",
+   "date": "2026-11-20",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "1 of 4 cards, stuck before, reached Goldilocks with the sweep (screenshot)",
+   "notes": "Confirms the two-step sweep for stubborn cards (sweep v_dip until CRC reads of 0x75 or 0x57 appear, then sweep the delay), first reported by @zanooda ('\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1573258858581987459 @zanooda],&#32;2026-11-20</span>): \"it works\"; \"once you find the sweet spot vdip then you sweep the delay somehow can get goldilocks on that stubborn card\", 1 of his 4 cards. '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1573272122531381269 @killred],&#32;2026-11-20</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1573273229626318991 @killred],&#32;2026-11-20</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1573289882606899211 @killred],&#32;2026-11-20</span>",
+   "date__precision": "1",
+   "confirmed by": "killred"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 5",
+   "page": "Voltage-glitch unlock (GA100VFI)",
+   "confirmed_by": "zanooda",
+   "date": "2026-11-22",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "2 of 8 cards: x16 at Gen2 became x8 at Gen4; fixed by re-soldering",
+   "notes": "Confirms the x8 link at Gen4 on a cap-modded card that had held x16 at Gen2, first reported by @jasonxoc ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1573983766227976273 @jasonxoc],&#32;2026-11-22</span>): \"i had the same issue with 2 of 8 cards. those were x16 on gen2 and became x8 on gen4. had to fix the soldering on the cards\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1573984077218979921 @zanooda],&#32;2026-11-22</span>",
+   "date__precision": "1",
+   "confirmed by": "zanooda"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 6",
+   "page": "Voltage-glitch unlock (GA100VFI)",
+   "confirmed_by": "mahxds",
+   "date": "2026-11-21",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "fuses burned for 80 GB, 64 GB shown on the CMP device ID; 80 GB with a modified cmpunlocker on 11-22",
+   "notes": "Confirms that a card burned for 80 GB but left on the CMP device ID shows 64 GB until the driver is changed, first reported by @biller007 ('\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1573151529559527498 @biller007],&#32;2026-11-20</span>): his card stayed at 64 GB after the burn; with a modified cmpunlocker and no device-ID change it showed \"80GB working fine now\". '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1573776195428814899 @mahxds],&#32;2026-11-21</span><br />'\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1573958924724473887 @mahxds],&#32;2026-11-22</span>",
+   "date__precision": "1",
+   "confirmed by": "mahxds"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 7",
+   "page": "Voltage-glitch unlock (GA100VFI)",
+   "confirmed_by": "meatsus",
+   "date": "2026-11-20",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "lower memory clock and bandwidth on the A100 VBIOS than on the CMP VBIOS (picture; no figures in text)",
+   "notes": "Confirms that the A100 VBIOS runs the HBM at a lower clock than the CMP 170HX VBIOS, first reported by @zagitta ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1572432609517117562 @zagitta],&#32;2026-11-18</span>). On the clean room server: \"one thing to point out is the lower memory clock on the A100 VBIOS compared with the CMP 170HX VBIOS\", \"hence the lower bandwidth of the A100\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1524508154900254840/1573285900723687567 @meatsus],&#32;2026-11-20&#32;(CMP 170hx Clean Room Discussion server)</span>",
+   "date__precision": "1",
+   "confirmed by": "meatsus"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 8",
+   "page": "Voltage-glitch unlock (GA100VFI)",
+   "confirmed_by": "stsoftware_88487",
+   "date": "2026-11-20",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "rows with bit 5 set burned to 0xffffffff, then new FF records; card back at 80 GB and 126 SMs",
+   "notes": "Confirms the restore of a card stuck by a bit-5 row by burning that row to all ones, first reported by @port00 ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1572516592045006908 @port00],&#32;2026-11-18</span>). On the clean room server: \"I invalidated broken rows with bit5=1 with 0xffffffff and burned all other useful rows as FF records\", \"80gb+126SM is here\"; Goldilocks first took more than 1000 tries on an X99 board. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1573315459980337202 @stsoftware_88487],&#32;2026-11-20&#32;(CMP 170hx Clean Room Discussion server)</span>",
+   "date__precision": "1",
+   "confirmed by": "stsoftware_88487"
   },
   {
    "pagetitle": "Water cooling/Confirmation 1",
