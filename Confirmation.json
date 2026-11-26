@@ -14,7 +14,7 @@
   "notes"
  ],
  "keys": "Row keys match the names in \"fields\" (underscores, for example decode_tps). The older spelling with a space (\"decode tps\") is kept in every row with the same value, so existing readers keep working.",
- "count": 91,
+ "count": 103,
  "rows": [
   {
    "pagetitle": "8 GB compute and HBM: limits and open questions/Confirmation 1",
@@ -75,6 +75,18 @@
    "notes": "Replying to @chrysos's report of a Xianyu card whose power connector the seller had glued to the housing, @neapopa: \"i've got one that had the pw connector glued as well. acetone works\". Confirms the glued connector and that acetone freed it, not the corrosion or the cap mod on @chrysos's card. '\"`UNIQ--templatestyles-00000004-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528513735575081070/1567241735715950646 @neapopa],&#32;2026-11-03</span>",
    "date__precision": "1",
    "confirmed by": "neapopa"
+  },
+  {
+   "pagetitle": "Card not detected or BAR allocation fails/Confirmation 1",
+   "page": "Card not detected or BAR allocation fails",
+   "confirmed_by": "fluffy_kaeloky",
+   "date": "2026-11-24",
+   "cards": "10 GB",
+   "result": "Reproduced",
+   "numbers": "Two stock 10 GB cards on one consumer host, both up after gpu-unlock 3.0.0-beta with pull request #372 and gpu_unlock.bar1_max_exp=14 (screenshot); under cmpunlocker only one initialised",
+   "notes": "Confirms the fix posted by @cmdrwaka324 with his pull request #372 ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1527286633643380797/1574244591929004122 @cmdrwaka324],&#32;2026-11-23&#32;(CMP 170hx Clean Room Discussion server)</span>): \"BAR size issues seems to be fixed with GPUUnlock on that PR. Cards are stable as well with the idle governor removed.\" '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1574804537016066159 @fluffy_kaeloky],&#32;2026-11-24</span>",
+   "date__precision": "1",
+   "confirmed by": "fluffy_kaeloky"
   },
   {
    "pagetitle": "DeepSeek V4 Flash 0731 on 4x 8 GB (allover326 PP4 DSpark)/Confirmation 1",
@@ -243,6 +255,18 @@
    "notes": "Amogh announced software ECC; 68x confirmed it live on master the same evening, and MistyAshHole ran \"v0.5 master w/ ECC\" clean for about 25 hours (64 GB, memtest clean, ECC 0). '\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1556442901095907450 @68x0],&#32;2026-10-04</span>",
    "date__precision": "1",
    "confirmed by": "68x0"
+  },
+  {
+   "pagetitle": "ECC/Confirmation 2",
+   "page": "ECC",
+   "confirmed_by": "akuchen_66498",
+   "date": "2026-11-24",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "An independent dump in the same state: rows 6 and 7, bit 28 = 1 and bit 29 = 1, 0x820228 reads 0 (ECC off)",
+   "notes": "Confirms the reading first posted by @kingsizexxxl ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1574797649398468631 @kingsizexxxl],&#32;2026-11-24&#32;(CMP 170hx Clean Room Discussion server)</span>) that ECC_EN and ECC_EN_CONTROL are both already burned to 1 on a CMP card, so effective ECC is off (see the ECC fuse fields section): \"I have an independent second dump with exactly this state.\" This confirms the fuse reading, not the software ECC of Confirmation 1. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1574799585757499474 @akuchen_66498],&#32;2026-11-24&#32;(CMP 170hx Clean Room Discussion server)</span>",
+   "date__precision": "1",
+   "confirmed by": "akuchen_66498"
   },
   {
    "pagetitle": "Fans and ducts/Confirmation 1",
@@ -593,6 +617,30 @@
    "confirmed by": "68x0"
   },
   {
+   "pagetitle": "Inkling 2 Mini on 1x 8 GB (vLLM SM80 patches)/Confirmation 1",
+   "page": "Inkling 2 Mini on 1x 8 GB (vLLM SM80 patches)",
+   "confirmed_by": "scallion_9883",
+   "date": "2026-11-22",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "About 200 tok/s decode and 9k tok/s prefill (\"200tg/9kpp with the tuned kernel\", 2026-11-22); about 200 tok/s decode and 10k tok/s prefill (2026-11-23)",
+   "notes": "Partly confirms the numbers of the snailbrainx patch set that @acoloss posted ('\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: repo [https://github.com/snailbrainx/inkling-2-mini-sm80 github.com/snailbrainx/inkling-2-mini-sm80] by snailbrainx on GitHub,&#32;posted by&#32;[https://discord.com/channels/1518634379604136178/1528826330454429706/1573600440929615882 @acoloss],&#32;2026-11-21</span>): the posts do not name the engine, the repo, the context, the quant or the card memory. '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1574105150543368294 @scallion_9883],&#32;2026-11-22</span><br />'\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1574482927411273941 @scallion_9883],&#32;2026-11-23</span>",
+   "date__precision": "1",
+   "confirmed by": "scallion_9883"
+  },
+  {
+   "pagetitle": "Inkling 2 Mini on 1x 8 GB (vLLM SM80 patches)/Confirmation 2",
+   "page": "Inkling 2 Mini on 1x 8 GB (vLLM SM80 patches)",
+   "confirmed_by": "68x0",
+   "date": "2026-11-22",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "Roughly the same as about 200 tok/s decode and 9k tok/s prefill (as posted), with a benchmark screenshot; two cards, each serving its own copy of the Mini; cards SM-unlocked at 126 and 128 SMs, run at 220 and 240 W",
+   "notes": "Confirms the numbers of @scallion_9883 ('\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1574105150543368294 @scallion_9883],&#32;2026-11-22</span>), which partly reproduce the snailbrainx numbers that @acoloss posted ('\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: repo [https://github.com/snailbrainx/inkling-2-mini-sm80 github.com/snailbrainx/inkling-2-mini-sm80] by snailbrainx on GitHub,&#32;posted by&#32;[https://discord.com/channels/1518634379604136178/1528826330454429706/1573600440929615882 @acoloss],&#32;2026-11-21</span>); the engine is not named. The SM count and power were his answer to @acoloss. '\"`UNIQ--templatestyles-0000000D-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1574107982499807327 @68x0],&#32;2026-11-22</span><br />'\"`UNIQ--templatestyles-0000000E-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1574135900592406538 @68x0],&#32;2026-11-22</span><br />'\"`UNIQ--templatestyles-0000000F-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1574174021791129621 @68x0],&#32;2026-11-22</span><br />'\"`UNIQ--templatestyles-00000010-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1574414839613366364 @68x0],&#32;2026-11-23</span>",
+   "date__precision": "1",
+   "confirmed by": "68x0"
+  },
+  {
    "pagetitle": "Llama.cpp on CMP cards/Confirmation 1",
    "page": "llama.cpp on CMP cards",
    "confirmed_by": "ju5t5omedude",
@@ -627,6 +675,30 @@
    "notes": "Confirms in part the gpu-unlock 3.0.0-beta idle result (about 23 W idle, first reported by @zagitta '\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1527286633643380797/1568735891596382301 @zagitta],&#32;2026-11-07&#32;(CMP 170hx Clean Room Discussion server)</span>): on the 3.0.0-beta, P8 is \"Saving something like 20w per card\" on cards that spend much of their time idle, and it coexists with RTX 3090s in the same box. '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1527286633643380797/1572633516238307404 @cmdrwaka324],&#32;2026-11-18&#32;(CMP 170hx Clean Room Discussion server)</span>",
    "date__precision": "1",
    "confirmed by": "cmdrwaka324"
+  },
+  {
+   "pagetitle": "P-states and idle power/Confirmation 2",
+   "page": "P-states and idle power",
+   "confirmed_by": "fluffy_kaeloky",
+   "date": "2026-11-24",
+   "cards": "10 GB",
+   "result": "Reproduced",
+   "numbers": "One 10 GB card on gpu-unlock 3.0.0-beta: a GSP PMU halt under load (every nvidia-smi value ERR, cold reboot needed) before; stable in inference with the HBM idle P8 path disabled",
+   "notes": "Confirms the fix first reported by @lycorascence on his 10 GB card ('\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1572611128947642560 @lycorascence],&#32;2026-11-18</span>): with the patch that disables the HBM idle P8 path and the bar1_max_exp pull request applied on the beta branch, \"Card seems fully stable in inference using that patch\". '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1574633307268714657 @fluffy_kaeloky],&#32;2026-11-24</span><br />'\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1574800697721884878 @fluffy_kaeloky],&#32;2026-11-24</span>",
+   "date__precision": "1",
+   "confirmed by": "fluffy_kaeloky"
+  },
+  {
+   "pagetitle": "P-states and idle power/Confirmation 3",
+   "page": "P-states and idle power",
+   "confirmed_by": "ichundes",
+   "date": "2026-11-24",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "One 8 GB card on gpu-unlock 3.0.0-beta: had to disable the HBM idle adjustment too (no further numbers posted)",
+   "notes": "Confirms on an 8 GB card the fix first reported by @lycorascence on a 10 GB card ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1572611128947642560 @lycorascence],&#32;2026-11-18</span>): \"i also had to disable the HBM idle adjustment on my 8GB card\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1574802630063030374 @ichundes],&#32;2026-11-24</span>",
+   "date__precision": "1",
+   "confirmed by": "ichundes"
   },
   {
    "pagetitle": "P2P/Confirmation 1",
@@ -845,6 +917,30 @@
    "confirmed by": "programmerboi"
   },
   {
+   "pagetitle": "Tyan S8030GM2NE/Confirmation 1",
+   "page": "Tyan S8030GM2NE",
+   "confirmed_by": "neapopa",
+   "date": "2026-11-23",
+   "cards": "",
+   "result": "Partly reproduced",
+   "numbers": "No card count, link width or speed posted",
+   "notes": "Asked whether anyone runs a CMP build on the board, he has the same board as the page's first report ('\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534370835220004885/1559213748290592780 @djpandaman],&#32;2026-10-12</span>): \"yes. got the same motherboard. gets the job done\". '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534370835220004885/1574524953875718167 @neapopa],&#32;2026-11-23</span>",
+   "date__precision": "1",
+   "confirmed by": "neapopa"
+  },
+  {
+   "pagetitle": "Tyan S8030GM2NE/Confirmation 2",
+   "page": "Tyan S8030GM2NE",
+   "confirmed_by": "gp.x",
+   "date": "2026-11-23",
+   "cards": "",
+   "result": "Partly reproduced",
+   "numbers": "No card count, link width or speed posted",
+   "notes": "Answering whether anyone runs a CMP build on the board, as on the page's first report ('\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534370835220004885/1559213748290592780 @djpandaman],&#32;2026-10-12</span>): \"yes, good board with plenty of pcie lanes\"; newer revisions have Gen4 NVMe slots and the latest BMC firmware, and his, bought on eBay without asking, is an older one. '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534370835220004885/1574532872625201234 @gp.x],&#32;2026-11-23</span>",
+   "date__precision": "1",
+   "confirmed by": "gp.x"
+  },
+  {
    "pagetitle": "Undervolting and power limits/Confirmation 1",
    "page": "Undervolting and power limits",
    "confirmed_by": "cibernox",
@@ -965,6 +1061,18 @@
    "confirmed by": "stsoftware_88487"
   },
   {
+   "pagetitle": "Unlock without bricking/Confirmation 7",
+   "page": "Unlock without bricking",
+   "confirmed_by": "akuchen_66498",
+   "date": "2026-11-24",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "rows 6 and 7: ECC_EN (bit 28) = 1, ECC_EN_CONTROL (bit 29) = 1, ECC off",
+   "notes": "Confirms the reading under Do not burn ECC_EN_CONTROL, first posted by @kingsizexxxl on the clean room server ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1574797649398468631 @kingsizexxxl],&#32;2026-11-24&#32;(CMP 170hx Clean Room Discussion server)</span>): on a CMP card both ECC fuse bits already read 1 in row 6 and its copy in row 7, so effective ECC is off. \"I have an independent second dump with exactly this state.\" His A100 capture reads bit 28 = 1 and bit 29 = 0, with ECC on. Whether any fuse route turns ECC on is still contested. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1574799585757499474 @akuchen_66498],&#32;2026-11-24&#32;(CMP 170hx Clean Room Discussion server)</span>",
+   "date__precision": "1",
+   "confirmed by": "akuchen_66498"
+  },
+  {
    "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 1",
    "page": "Voltage-glitch unlock (GA100VFI)",
    "confirmed_by": "killred",
@@ -975,6 +1083,30 @@
    "notes": "Confirms the cards that do not reach Goldilocks, first reported by @fouvy. ('\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572657499562049680 @fouvy.],&#32;2026-11-18</span>): \"Also one of my card seems can never get into goldilocks\", \"dsov=0 always comes with crc=0x00\"; the same Pico worked on his other three cards. '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1572969260408635393 @killred],&#32;2026-11-19</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1572969388347359404 @killred],&#32;2026-11-19</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1572971830938050651 @killred],&#32;2026-11-19</span>",
    "date__precision": "1",
    "confirmed by": "killred"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 10",
+   "page": "Voltage-glitch unlock (GA100VFI)",
+   "confirmed_by": "thad1337",
+   "date": "2026-11-25",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "Goldilocks took longer after 1 burn",
+   "notes": "Confirms that a card is harder to glitch after an FF burn, first reported by @kingsizexxxl ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572985464829509664 @kingsizexxxl],&#32;2026-11-19</span>): \"Each new row makes it harder in my experience\". On the clean room server: \"Getting into the goldilocks state took longer after I did 1 burn.\" '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1575191535509700710 @thad1337],&#32;2026-11-25&#32;(CMP 170hx Clean Room Discussion server)</span>",
+   "date__precision": "1",
+   "confirmed by": "thad1337"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 11",
+   "page": "Voltage-glitch unlock (GA100VFI)",
+   "confirmed_by": "thad1337",
+   "date": "2026-11-25",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "most luck around 40-42 C with his first card (which sensor was not stated)",
+   "notes": "Matches the temperature window first reported by @samuel_hayden. ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572287757458472981 @samuel_hayden.],&#32;2026-11-17</span>): his first card was only sensitive in a range around 40.5-42.5 C, read from the VRM controller. On the clean room server: \"I have had the most luck around 40-42c with my first card.\" '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1575191535509700710 @thad1337],&#32;2026-11-25&#32;(CMP 170hx Clean Room Discussion server)</span>",
+   "date__precision": "1",
+   "confirmed by": "thad1337"
   },
   {
    "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 2",
@@ -1059,6 +1191,18 @@
    "notes": "Confirms the restore of a card stuck by a bit-5 row by burning that row to all ones, first reported by @port00 ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1572516592045006908 @port00],&#32;2026-11-18</span>). On the clean room server: \"I invalidated broken rows with bit5=1 with 0xffffffff and burned all other useful rows as FF records\", \"80gb+126SM is here\"; Goldilocks first took more than 1000 tries on an X99 board. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1573315459980337202 @stsoftware_88487],&#32;2026-11-20&#32;(CMP 170hx Clean Room Discussion server)</span>",
    "date__precision": "1",
    "confirmed by": "stsoftware_88487"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 9",
+   "page": "Voltage-glitch unlock (GA100VFI)",
+   "confirmed_by": "akuchen_66498",
+   "date": "2026-11-24",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "rows 6 and 7: ECC_EN (bit 28) = 1 and ECC_EN_CONTROL (bit 29) = 1, 0x820228 reads 0 (ECC off)",
+   "notes": "Confirms the ECC fuse reading first reported by @kingsizexxxl ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1574797649398468631 @kingsizexxxl],&#32;2026-11-24&#32;(CMP 170hx Clean Room Discussion server)</span>): both ECC bits already read 1 in row 6 and its copy, row 7, so effective ECC is off. On the clean room server: \"I have an independent second dump with exactly this state\"; his A100 (20b0) capture reads bit 28 = 1, bit 29 = 0 (ECC on). Whether any fuse route turns ECC on stays contested on the page; raw row words are not reproduced. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1574799585757499474 @akuchen_66498],&#32;2026-11-24&#32;(CMP 170hx Clean Room Discussion server)</span>",
+   "date__precision": "1",
+   "confirmed by": "akuchen_66498"
   },
   {
    "pagetitle": "Water cooling/Confirmation 1",
