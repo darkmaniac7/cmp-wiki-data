@@ -98,14 +98,14 @@
    "page": "NVLink",
    "unlocks": "NVLink",
    "driver_version": "n/a",
-   "unlock_build": "none public",
+   "unlock_build": "fuse record and board work (GA100VFI write-up); no software-only unlock",
    "variant": "both",
    "steps_page": "NVLink",
    "download": "",
-   "status": "Theory",
+   "status": "Reported",
    "source": "https://discord.com/channels/1518634379604136178/1534501623471145011/1556555596088746037",
    "driver version": "n/a",
-   "unlock build": "none public",
+   "unlock build": "fuse record and board work (GA100VFI write-up); no software-only unlock",
    "steps page": "NVLink"
   },
   {
