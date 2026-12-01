@@ -14,8 +14,20 @@
   "notes"
  ],
  "keys": "Row keys match the names in \"fields\" (underscores, for example decode_tps). The older spelling with a space (\"decode tps\") is kept in every row with the same value, so existing readers keep working.",
- "count": 103,
+ "count": 118,
  "rows": [
+  {
+   "pagetitle": "32 GB cards (subsystem 10de:1586)/Confirmation 1",
+   "page": "32 GB cards (subsystem 10de:1586)",
+   "confirmed_by": "bsz2165",
+   "date": "2026-11-30",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "64 GB not stable on his two 32 GB cards",
+   "notes": "Confirms the report by @francois_yacob that his 32 GB card runs stable at 32 GB but not at 64 GB ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1576983541617524836 @francois_yacob],&#32;2026-11-30</span>): \"same here\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1576984431464554688 @bsz2165],&#32;2026-11-30</span>",
+   "date__precision": "1",
+   "confirmed by": "bsz2165"
+  },
   {
    "pagetitle": "8 GB compute and HBM: limits and open questions/Confirmation 1",
    "page": "8 GB compute and HBM: limits and open questions",
@@ -65,6 +77,18 @@
    "confirmed by": "killred"
   },
   {
+   "pagetitle": "8 GB compute and HBM: limits and open questions/Confirmation 5",
+   "page": "8 GB compute and HBM: limits and open questions",
+   "confirmed_by": "lia_oc",
+   "date": "2026-11-25",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "126 SMs and 80 GB on a card cross-flashed to the A100 VBIOS",
+   "notes": "Confirms that the A100 VBIOS runs a card past the retail A100's 108 SMs, reported by @danske1 (\"Yeah, I'm running A100 bios with 126SMs\"). '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1575426800538882069 @danske1],&#32;2026-11-26</span> @lia_oc, asked how many SMs her first cross-flashed card has: \"126\", \"/ 80gb\". '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1575289256220299285 @lia_oc],&#32;2026-11-25</span><br />'\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1575289297169285293 @lia_oc],&#32;2026-11-25</span>",
+   "date__precision": "1",
+   "confirmed by": "lia_oc"
+  },
+  {
    "pagetitle": "Buying/Confirmation 1",
    "page": "Buying",
    "confirmed_by": "neapopa",
@@ -87,6 +111,18 @@
    "notes": "Confirms the fix posted by @cmdrwaka324 with his pull request #372 ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1527286633643380797/1574244591929004122 @cmdrwaka324],&#32;2026-11-23&#32;(CMP 170hx Clean Room Discussion server)</span>): \"BAR size issues seems to be fixed with GPUUnlock on that PR. Cards are stable as well with the idle governor removed.\" '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1574804537016066159 @fluffy_kaeloky],&#32;2026-11-24</span>",
    "date__precision": "1",
    "confirmed by": "fluffy_kaeloky"
+  },
+  {
+   "pagetitle": "CMP 90HX unlock hub/Confirmation 1",
+   "page": "CMP 90HX unlock hub",
+   "confirmed_by": "gentoolover",
+   "date": "2026-11-27",
+   "cards": "",
+   "result": "Reproduced",
+   "numbers": "both of his 90HX cards: 17 TPCs fused off in 7 GPCs, no defect bit on them",
+   "notes": "Confirms the ssdiag floorsweep read first described by @emogop ('\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1575708905353379933 @emogop],&#32;2026-11-27</span>): a read-only check on Windows that shows which 90HX cards have TPCs fused off with no defect bit, so they could gain SMs if the glitch is ever adapted to GA102. Both of gentoolover's cards read the same verdict. '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1575883640997552129 @gentoolover],&#32;2026-11-27</span>",
+   "date__precision": "1",
+   "confirmed by": "gentoolover"
   },
   {
    "pagetitle": "DeepSeek V4 Flash 0731 on 4x 8 GB (allover326 PP4 DSpark)/Confirmation 1",
@@ -147,6 +183,18 @@
    "notes": "Four stock, unmodded cards using allover326/deepseek-v4-cmp170hx (linked by regaly). Decode is below the repo's 98.1 tok/s. '\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1546283455204040726 @cmdrwaka324],&#32;2026-09-06</span><br />'\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1546292970301562940 @reggie7756],&#32;2026-09-06</span>",
    "date__precision": "1",
    "confirmed by": "cmdrwaka324"
+  },
+  {
+   "pagetitle": "DeepSeek V4.1 Flash on 2x 8 GB plus 1x 10 GB (AlexBrandes A4NX 2.2 bpw PP3)/Confirmation 1",
+   "page": "DeepSeek V4.1 Flash on 2x 8 GB plus 1x 10 GB (AlexBrandes A4NX 2.2 bpw PP3)",
+   "confirmed_by": "scallion_9883",
+   "date": "2026-11-29",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "Two 80 GB cards (not the 64 + 40 + 64 GB set of the recipe); KV cache about 600K tokens, \"super tight\"; speed \"pretty close to the stated #s in the repo\", no tok/s posted",
+   "notes": "Confirms the two-card fit named by the author, @alexbrandes (\"a DeepSeek 4.1 quant that fits on 3 cards, or 2x 80GB\", '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1575013050413486170 @alexbrandes],&#32;2026-11-25</span>), which the README gives only as an estimate of about 600,000 tokens of KV. @scallion_9883: \"this works surprisingly well on 2 80gbs (ctx is super tight at 600k for DS but it works)\". '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1576416751942635662 @scallion_9883],&#32;2026-11-29</span><br />'\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1576418217973256374 @scallion_9883],&#32;2026-11-29</span>",
+   "date__precision": "1",
+   "confirmed by": "scallion_9883"
   },
   {
    "pagetitle": "DeepSeek V4.1 Flash on 4x 8 GB (CurtisAccelerate TC-MoE)/Confirmation 1",
@@ -461,6 +509,18 @@
    "confirmed by": "danske1"
   },
   {
+   "pagetitle": "Gigabyte G292-Z20/Confirmation 3",
+   "page": "Gigabyte G292-Z20",
+   "confirmed_by": "cute_sc2",
+   "date": "2026-11-26",
+   "cards": "",
+   "result": "Reproduced",
+   "numbers": "No EPYC 7003 (Milan) support on his G292-Z20; he fits an EPYC 7K62 (Rome)",
+   "notes": "Confirms that the server takes EPYC 7002 and not 7003, first reported by @danske1 for his rev 100 (\"It takes EPYC 7002 (the 7003 revision cost much more)\", '\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518691940646781070/1534161876659998730 @danske1],&#32;2026-08-04</span>). Told that a seller claimed Milan support after a BIOS update, @cute_sc2: \"It doesn't, I'll put a 7k62 in it.\" His board revision was not stated. '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534370835220004885/1575540274346725417 @cute_sc2],&#32;2026-11-26</span>",
+   "date__precision": "1",
+   "confirmed by": "cute_sc2"
+  },
+  {
    "pagetitle": "GLM 5.3 Flash on 2x 8 GB (AlexBrandes vLLM EXL3 PP2)/Confirmation 1",
    "page": "GLM 5.3 Flash on 2x 8 GB (AlexBrandes vLLM EXL3 PP2)",
    "confirmed_by": "fallengod9962",
@@ -663,6 +723,18 @@
    "notes": "Mbelli, on the CMP 170hx Clean Room Discussion server, has unlocked two 10 GB cards to 48 GB; he thinks more than 48 GB would need a Samsung-specific initialization. '\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1524508154900254840/1572272159605399704 @mbelli],&#32;2026-11-17&#32;(CMP 170hx Clean Room Discussion server)</span>",
    "date__precision": "1",
    "confirmed by": "mbelli"
+  },
+  {
+   "pagetitle": "NVLink/Confirmation 1",
+   "page": "NVLink",
+   "confirmed_by": "dalzyyy",
+   "date": "2026-11-28",
+   "cards": "both",
+   "result": "Partly reproduced",
+   "numbers": "schematic reading; no bridge measured",
+   "notes": "Agrees with mrpandagod's reading that the middle bridge is active and both side bridges are passive ('\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1571461459949527174 @djpandaman],&#32;2026-11-15</span>): DaLZy says the refclk only comes from the middle bridge and the left and right connectors have no 3.3 V, from the schematic. Partly, because it is a schematic reading and not a measured bridge; whether A100 bridges are passive is still contested on the page. '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1576287882610745499 @dalzyyy],&#32;2026-11-28</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1576287912407072909 @dalzyyy],&#32;2026-11-28</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1576288326489743585 @dalzyyy],&#32;2026-11-28</span>",
+   "date__precision": "1",
+   "confirmed by": "dalzyyy"
   },
   {
    "pagetitle": "P-states and idle power/Confirmation 1",
@@ -989,6 +1061,18 @@
    "confirmed by": "bigptoughneigh"
   },
   {
+   "pagetitle": "Undervolting and power limits/Confirmation 5",
+   "page": "Undervolting and power limits",
+   "confirmed_by": "port00",
+   "date": "2026-11-29",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "Core offset applied on the A100 VBIOS (screenshot); needs driver 615 or higher; idle power about 30 to 35 W; memory frequency not tried",
+   "notes": "Confirms the core offset on the A100 VBIOS first reported by @._.patrik, whose offset applied and undervolted his glitched 8 GB card ('\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572641667658420225 @._.patrik],&#32;2026-11-18</span>). @port00 runs it: \"yes it is possible i am using it\", and \"you do need driver 615 or higher for it to work\". '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1576565440203980801 @port00],&#32;2026-11-29</span><br />'\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1576566064244981781 @port00],&#32;2026-11-29</span>",
+   "date__precision": "1",
+   "confirmed by": "port00"
+  },
+  {
    "pagetitle": "Unlock without bricking/Confirmation 1",
    "page": "Unlock without bricking",
    "confirmed_by": "mbelli",
@@ -1073,6 +1157,18 @@
    "confirmed by": "akuchen_66498"
   },
   {
+   "pagetitle": "Unlock without bricking/Confirmation 8",
+   "page": "Unlock without bricking",
+   "confirmed_by": "oldangryandcynical",
+   "date": "2026-11-28",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "ground lead on the PCB screw mount with a PCBite kit; two cards finished",
+   "notes": "Confirms the \"Where it goes\" bullet under Is the ground wire needed?, first reported by @lia_oc: \"Ground location doesn't matter as long as it's a ground\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1575121179243712554 @lia_oc],&#32;2026-11-25&#32;(CMP 170hx Clean Room Discussion server)</span> @oldangryandcynical: \"Ground it, any ground will do e.g. against the PCB screw mount\"; his first card took more than about 1,500 retries, and the second reached Goldilocks on the first try. '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1576324434162090085 @oldangryandcynical],&#32;2026-11-28</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1576221060968218694 @oldangryandcynical],&#32;2026-11-28</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1576325354706964733 @oldangryandcynical],&#32;2026-11-28</span>",
+   "date__precision": "1",
+   "confirmed by": "oldangryandcynical"
+  },
+  {
    "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 1",
    "page": "Voltage-glitch unlock (GA100VFI)",
    "confirmed_by": "killred",
@@ -1107,6 +1203,90 @@
    "notes": "Matches the temperature window first reported by @samuel_hayden. ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572287757458472981 @samuel_hayden.],&#32;2026-11-17</span>): his first card was only sensitive in a range around 40.5-42.5 C, read from the VRM controller. On the clean room server: \"I have had the most luck around 40-42c with my first card.\" '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1575191535509700710 @thad1337],&#32;2026-11-25&#32;(CMP 170hx Clean Room Discussion server)</span>",
    "date__precision": "1",
    "confirmed by": "thad1337"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 12",
+   "page": "Voltage-glitch unlock (GA100VFI)",
+   "confirmed_by": "biller007",
+   "date": "2026-11-30",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "5 NVDEC, 1 NVJPG and 1 OFA engines, 8 MIG instances up to 8g.80gb, on the 170HX VBIOS",
+   "notes": "Confirms MIG, NVJPG and NVDEC opened after the glitch, first reported by @gnasherrr (\"mig+nvjpg+nvdec cracked it seems\"). '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1574199078416289906 @gnasherrr],&#32;2026-11-22</span> @biller007 \"unlocked more today\" on a card with the 170HX VBIOS and posted his values against a real A100 80GB; how each value was read was not posted. '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1577060563362513049 @biller007],&#32;2026-11-30</span><br />'\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1577060637610348656 @biller007],&#32;2026-11-30</span>",
+   "date__precision": "1",
+   "confirmed by": "biller007"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 13",
+   "page": "Voltage-glitch unlock (GA100VFI)",
+   "confirmed_by": "deced_123",
+   "date": "2026-11-28",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "one more finished card at 64 GB and 128 SMs",
+   "notes": "Confirms that 64 GB cards keep showing 128 SMs, first reported by @mbelli (\"Feel like I’ve seen all 128 SMs on the 64gb cards so far\"). '\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1574100662323646596 @mbelli],&#32;2026-11-22</span> @deced_123: \"Mine is also 64gb and 128sm\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1576322453045780652 @deced_123],&#32;2026-11-28</span>",
+   "date__precision": "1",
+   "confirmed by": "deced_123"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 14",
+   "page": "Voltage-glitch unlock (GA100VFI)",
+   "confirmed_by": "kingsizexxxl",
+   "date": "2026-11-23",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "changed both device IDs, devid A and devid B (no readout in this post)",
+   "notes": "Matches the step posted by @zagitta ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1527286633643380797/1571281784585322527 @zagitta],&#32;2026-11-14&#32;(CMP 170hx Clean Room Discussion server)</span>): \"nvflash, change devida + devidb, coldboot, nvlfash a100 bios shared here earlier\". Asked whether anyone had changed the device ID: \"i changed both\". No device-ID value is given here. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1574456013543968982 @kingsizexxxl],&#32;2026-11-23</span>",
+   "date__precision": "1",
+   "confirmed by": "kingsizexxxl"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 15",
+   "page": "Voltage-glitch unlock (GA100VFI)",
+   "confirmed_by": "mrpec",
+   "date": "2026-11-25",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "runs the A100 VBIOS without the software unlocker on every card he converted (screenshot; no card count, driver version or readout)",
+   "notes": "Matches the report of a re-fused card running without cmpunlocker by @meatsus ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1524508154900254840/1573284857356886038 @meatsus],&#32;2026-11-20&#32;(CMP 170hx Clean Room Discussion server)</span>): \"the one on the bottom runs with standard drivers, no cmpunlocker\". On the clean room server, asked whether he already runs the A100 VBIOS that way: \"Yes, running on all I've converted so far\". Whether cmpunlocker is still needed stays contested on the page. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1575165814703783987 @mrpec],&#32;2026-11-25&#32;(CMP 170hx Clean Room Discussion server)</span>",
+   "date__precision": "1",
+   "confirmed by": "mrpec"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 16",
+   "page": "Voltage-glitch unlock (GA100VFI)",
+   "confirmed_by": "danske1",
+   "date": "2026-11-25",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "2 cards flashed to the A100 VBIOS with nvflash, no SPI programmer",
+   "notes": "Confirms the A100 VBIOS cross-flash with nvflash on a glitched 8 GB card and no CH341A, first reported by @lia_oc (\"One down, three to go\", screenshot). '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1575287086217568397 @lia_oc],&#32;2026-11-25</span> @danske1: \"Yeah man you don't need spi programmer, I've flashed 2 so far no issues\"; keep one around, and always back up the 170HX VBIOS first. '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1575288890703749203 @danske1],&#32;2026-11-25</span><br />'\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1575289047293759650 @danske1],&#32;2026-11-25</span>",
+   "date__precision": "1",
+   "confirmed by": "danske1"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 17",
+   "page": "Voltage-glitch unlock (GA100VFI)",
+   "confirmed_by": "froggao",
+   "date": "2026-11-26",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "nvflash first asked for an SPI flash; the flash then went through with nvflash and the card was detected about an hour after the reboot",
+   "notes": "Partly confirms the A100 VBIOS cross-flash with nvflash and no SPI programmer, first reported by @lia_oc. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1575287086217568397 @lia_oc],&#32;2026-11-25</span> @froggao's card, with its device ID already burned: nvflash \"told me I had to flash it via spi\"; then \"no way it flashed\", the card did not appear after the reboot, and later \"ITS DETECTED\". '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1575287513377939569 @froggao],&#32;2026-11-25</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1575314461823344653 @froggao],&#32;2026-11-26</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1575329800166576231 @froggao],&#32;2026-11-26</span>",
+   "date__precision": "1",
+   "confirmed by": "froggao"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 18",
+   "page": "Voltage-glitch unlock (GA100VFI)",
+   "confirmed_by": "port00",
+   "date": "2026-11-30",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "MIG enabled on a card with the A100 identity (screenshot); instance count not stated",
+   "notes": "Confirms that MIG works on the A100 route, a general answer by @wakeupmbrc1 with nothing shown (\"yes, MIG and all the things are working\"). '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1572944980077580381 @wakeupmbrc1],&#32;2026-11-19</span> @port00: \"MIG enabled just in case anyone is interested\" (screenshot); asked by @froggao whether that is on the A100, \"Yes\". '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1576837359490695310 @port00],&#32;2026-11-30</span><br />'\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1576843941964423262 @port00],&#32;2026-11-30</span>",
+   "date__precision": "1",
+   "confirmed by": "port00"
   },
   {
    "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 2",
