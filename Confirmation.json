@@ -14,7 +14,7 @@
   "notes"
  ],
  "keys": "Row keys match the names in \"fields\" (underscores, for example decode_tps). The older spelling with a space (\"decode tps\") is kept in every row with the same value, so existing readers keep working.",
- "count": 118,
+ "count": 139,
  "rows": [
   {
    "pagetitle": "32 GB cards (subsystem 10de:1586)/Confirmation 1",
@@ -197,6 +197,18 @@
    "confirmed by": "scallion_9883"
   },
   {
+   "pagetitle": "DeepSeek V4.1 Flash on 2x 8 GB plus 1x 10 GB (AlexBrandes A4NX 2.2 bpw PP3)/Confirmation 2",
+   "page": "DeepSeek V4.1 Flash on 2x 8 GB plus 1x 10 GB (AlexBrandes A4NX 2.2 bpw PP3)",
+   "confirmed_by": "fallengod9962",
+   "date": "2026-12-01",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "Two 80 GB cards (not the 64 + 40 + 64 GB set of the recipe): 100 tok/s single stream, 300 tok/s at 4 streams, prefill about 3K tok/s, KV cache 800K tokens with a 500 MB margin (12-01); at x16, 80 to 190 tok/s decode, about 3,000 tok/s prefill, KV cache 700K tokens (12-08)",
+   "notes": "Runs the recipe of @alexbrandes, whose own numbers are on three cards (118.3 to 240.5 tok/s single stream, 3,145 to 4,110 tok/s prefill) and who named two 80 GB cards as a fit ('\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1575013050413486170 @alexbrandes],&#32;2026-11-25</span>). @fallengod9962: \"I only get 300tok/s concurrent with 4 stream and 100tok/s single on dual cmp170hx\", \"80gb modded\". '\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1577205677183467587 @fallengod9962],&#32;2026-12-01</span><br />'\"`UNIQ--templatestyles-0000000D-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1577205700017397811 @fallengod9962],&#32;2026-12-01</span><br />'\"`UNIQ--templatestyles-0000000E-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1577349213539274763 @fallengod9962],&#32;2026-12-01</span><br />'\"`UNIQ--templatestyles-0000000F-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1579831907338686465 @fallengod9962],&#32;2026-12-08</span><br />'\"`UNIQ--templatestyles-00000010-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1579832089182994493 @fallengod9962],&#32;2026-12-08</span>",
+   "date__precision": "1",
+   "confirmed by": "fallengod9962"
+  },
+  {
    "pagetitle": "DeepSeek V4.1 Flash on 4x 8 GB (CurtisAccelerate TC-MoE)/Confirmation 1",
    "page": "DeepSeek V4.1 Flash on 4x 8 GB (CurtisAccelerate TC-MoE)",
    "confirmed_by": "anon33anon",
@@ -267,6 +279,18 @@
    "notes": "Recipe 1.0.0 on four cards of an 8-card box with pqhaz's heretic patch written into the official shards, a miner co-resident (--gpu-memory-utilization 0.92), Engram on SSD, his own bench script. Tool calls work. Published speeds not reached. '\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: @darkmaniac7,&#32;2026-10-29&#32;(lab notes)</span>",
    "date__precision": "1",
    "confirmed by": "darkmaniac7"
+  },
+  {
+   "pagetitle": "DeepSeek V4.1 Flash on 4x 8 GB at 80 GB (canoziia vLLM SM80 TP4)/Confirmation 1",
+   "page": "DeepSeek V4.1 Flash on 4x 8 GB at 80 GB (canoziia vLLM SM80 TP4)",
+   "confirmed_by": "01010010_",
+   "date": "2026-12-04",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "Four unlocked cards, official weights, \"10K prefill\" (a screenshot); engine, context and decode speed not stated",
+   "notes": "Partly confirms the recipe of @canoziia, unmodified DeepSeek-V4.1-Flash on four 80 GB cards \"with 10K tok/s prefill\" ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1575099167477342219 @canoziia],&#32;2026-11-25</span>). @01010010_: \"unlocked all of my cards,  4 170hxs are able to serve deepseek 1017 at 10K prefill  official weights\". He did not say which engine he runs, so this is a matching result, not a confirmed run of this repo. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1578269392884469852 @01010010_],&#32;2026-12-04</span>",
+   "date__precision": "1",
+   "confirmed by": "01010010_"
   },
   {
    "pagetitle": "DeepSeek V4.1 Flash on 8x 8 GB (Zanooda PP8)/Confirmation 1",
@@ -459,6 +483,18 @@
    "notes": "Ran @scallion_9883's read-only ga100_topology_report.py ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1527286633643380797/1530229929948614800 @scallion_9883],&#32;2026-07-24&#32;(CMP 170hx Clean Room Discussion server)</span>) on an 8 GB card, July topology dumps: 5 active GPCs, 35 TPCs and 70 SMs, the card at its fuse floor, no defective GPC. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1527286633643380797/1530248443090567269 @newman_08462],&#32;2026-07-24&#32;(CMP 170hx Clean Room Discussion server)</span>",
    "date__precision": "1",
    "confirmed by": "newman_08462"
+  },
+  {
+   "pagetitle": "Fuses and floorsweep maps/Confirmation 3",
+   "page": "Fuses and floorsweep maps",
+   "confirmed_by": "n2dcrypt",
+   "date": "2026-12-04",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "no read posted; the same rule restated, column fuses are one-way OTP",
+   "notes": "Partly confirms FP64 and ECC poison containment cannot be re-enabled through FF records, first posted by @dalzyyy from memory: \"off the top of my head fp64 and ecc poison containment are the 2 things that are column backed and cant be reenabled by FFs\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1527286633643380797/1571498617246842932 @dalzyyy],&#32;2026-11-15&#32;(CMP 170hx Clean Room Discussion server)</span> @n2dcrypt: ECC and FP64 are reachable only with column fuse burns, not with FF appends, and those are OTP, burned once with no undo, unlike the last-write-wins FF records; he put them off on his own cards. Like the first post, this is a statement, not a fuse read. '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1520424135849934961/1578229721651478539 @n2dcrypt],&#32;2026-12-04&#32;(CMP 170hx Clean Room Discussion server)</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1578254726229921933 @n2dcrypt],&#32;2026-12-04</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1578255046942920776 @n2dcrypt],&#32;2026-12-04</span>",
+   "date__precision": "1",
+   "confirmed by": "n2dcrypt"
   },
   {
    "pagetitle": "Gen2 link retrain/Confirmation 1",
@@ -677,6 +713,18 @@
    "confirmed by": "68x0"
   },
   {
+   "pagetitle": "Image, video, voice and training/Confirmation 1",
+   "page": "Image, video, voice and training",
+   "confirmed_by": "fallengod9962",
+   "date": "2026-12-08",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "No numbers: loopcd works very well on stuck reverse-engineering tasks, but repeat loops remain",
+   "notes": "Partly confirms the loop adapter for DeepSeek V4.1 Flash that @gnasherrr trained on his own GPUs, first reported with \"Beats the authors lora by a lot\" ('\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1578431647064268885 @gnasherrr],&#32;2026-12-04</span>). @fallengod9962 first called R1 a game changer that ran with no repeats, then took that back after a screenshot ('\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1578619596729098312 @fallengod9962],&#32;2026-12-05</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1578620038930501723 @fallengod9962],&#32;2026-12-05</span>). On 2026-12-08: \"The loopcd work amazing with DeepSeek , esp on stucked reverse engineering task but I keep having issue with repeat loop so can't trust it to run unattended overnight\". '\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1579832752780349441 @fallengod9962],&#32;2026-12-08</span>",
+   "date__precision": "1",
+   "confirmed by": "fallengod9962"
+  },
+  {
    "pagetitle": "Inkling 2 Mini on 1x 8 GB (vLLM SM80 patches)/Confirmation 1",
    "page": "Inkling 2 Mini on 1x 8 GB (vLLM SM80 patches)",
    "confirmed_by": "scallion_9883",
@@ -737,6 +785,30 @@
    "confirmed by": "dalzyyy"
   },
   {
+   "pagetitle": "Other CMP cards and other NVIDIA GPUs/Confirmation 1",
+   "page": "Other CMP cards and other NVIDIA GPUs",
+   "confirmed_by": "acedogblast",
+   "date": "2026-12-07",
+   "cards": "",
+   "result": "Reproduced",
+   "numbers": "gpcprobe: half of the A30's HBM marked defective, not disabled",
+   "notes": "Confirms the A30 reading by @.martymarty that the A30's disabled HBM is also marked defective, so the CMP memory unlocks do not apply and 24 GiB is the ceiling ('\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1545459428864696410/1577087268206809181 @.martymarty],&#32;2026-11-30</span>): \"my card had half of the HBM marked as defective rather than disabled\". '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1545459428864696410/1579344423446122567 @acedogblast],&#32;2026-12-07</span>",
+   "date__precision": "1",
+   "confirmed by": "acedogblast"
+  },
+  {
+   "pagetitle": "Other CMP cards and other NVIDIA GPUs/Confirmation 2",
+   "page": "Other CMP cards and other NVIDIA GPUs",
+   "confirmed_by": "karl0275",
+   "date": "2026-12-07",
+   "cards": "",
+   "result": "Partly reproduced",
+   "numbers": "believes both of his A30s read all defective; no readout posted",
+   "notes": "Partly confirms the A30 reading by @.martymarty that the A30's disabled HBM is also marked defective ('\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1545459428864696410/1577087268206809181 @.martymarty],&#32;2026-11-30</span>), answering @acedogblast's gpcprobe result: \"Mine were all defective too I believe\". '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1545459428864696410/1579626609164427285 @karl0275],&#32;2026-12-07</span>",
+   "date__precision": "1",
+   "confirmed by": "karl0275"
+  },
+  {
    "pagetitle": "P-states and idle power/Confirmation 1",
    "page": "P-states and idle power",
    "confirmed_by": "cmdrwaka324",
@@ -771,6 +843,18 @@
    "notes": "Confirms on an 8 GB card the fix first reported by @lycorascence on a 10 GB card ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1572611128947642560 @lycorascence],&#32;2026-11-18</span>): \"i also had to disable the HBM idle adjustment on my 8GB card\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1574802630063030374 @ichundes],&#32;2026-11-24</span>",
    "date__precision": "1",
    "confirmed by": "ichundes"
+  },
+  {
+   "pagetitle": "P-states and idle power/Confirmation 4",
+   "page": "P-states and idle power",
+   "confirmed_by": "catchyuser",
+   "date": "2026-12-07",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "About 15 % idle power saved on an 8 GB card at 64 GB (not converted to the A100 identity)",
+   "notes": "Partly confirms the idle saving from <code>'\"`UNIQ--nowiki-00000008-QINU`\"'</code> in the vLLM container, first reported by @biller007 on a card converted to the A100 80GB identity, 62-65 W down to 41 W ('\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1579327612189282347 @biller007],&#32;2026-12-07</span>). @catchyuser: \"I am able to save 15% using this command on CMP170HX - 8/64GB model\". '\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1579352767921651797 @catchyuser],&#32;2026-12-07</span>",
+   "date__precision": "1",
+   "confirmed by": "catchyuser"
   },
   {
    "pagetitle": "P2P/Confirmation 1",
@@ -855,6 +939,18 @@
    "notes": "Confirms about four cards per 1,600 W PSU (first reported by @okrasit., four cards at a 300 W cap on one 1,600 W PSU '\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1556772848041988238 @okrasit.],&#32;2026-10-05</span>). '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1556772789510344801 @n2dcrypt],&#32;2026-10-05</span>",
    "date__precision": "1",
    "confirmed by": "n2dcrypt"
+  },
+  {
+   "pagetitle": "Quantization on the 170HX/Confirmation 1",
+   "page": "Quantization on the 170HX",
+   "confirmed_by": "voidgiraffe",
+   "date": "2026-12-02",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "INT8 KV barely degrades quality in his own tests (no numbers posted)",
+   "notes": "Partly confirms the INT8 KV cache result of @wakeupmbrc1 on Qwen3.8 Flash Next W4A16, a 50-60 % larger KV pool with the same quality on code and maybe 0.5 % perplexity on prose ('\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1577628057605513347 @wakeupmbrc1],&#32;2026-12-02</span>). @voidgiraffe: \"i used bf16 kv but I'm going to swap to int8, in my tests it barely degardes quality\", and his recipes going forward will use INT8. '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1577628112504758277 @voidgiraffe],&#32;2026-12-02</span><br />'\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1577628156481765500 @voidgiraffe],&#32;2026-12-02</span>",
+   "date__precision": "1",
+   "confirmed by": "voidgiraffe"
   },
   {
    "pagetitle": "Qwen3.8 27B on 1x 8 GB (W4A16 vLLM)/Confirmation 1",
@@ -951,6 +1047,30 @@
    "notes": "Three unlocked 8 GB cards, pulled the author's branch. Later runs used an uncensored model variant to get MTP working (MTP 1 token) and moved to 2 cards with the persistent NVMe KV cache, freeing the third card; prefill only slightly lower on 2 cards. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1557582389117587527 @68x0],&#32;2026-10-08</span><br />'\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1557582593354899587 @68x0],&#32;2026-10-08</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1557910994322333746 @68x0],&#32;2026-10-09</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1558900482355896435 @68x0],&#32;2026-10-11</span>",
    "date__precision": "1",
    "confirmed by": "68x0"
+  },
+  {
+   "pagetitle": "Qwen4-35B-A3B on 1x 8 GB (snailbrainx vLLM FP8 DFlash2)/Confirmation 1",
+   "page": "Qwen4-35B-A3B on 1x 8 GB (snailbrainx vLLM FP8 DFlash2)",
+   "confirmed_by": "phoenixone7",
+   "date": "2026-12-04",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "The repo's patch on his own W8A8 INT8 quant, one 64 GB card at 200 W: about 10 % faster across the board; about 195 tok/s one stream with MTP",
+   "notes": "Partly confirms the patch set posted by @acoloss ('\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1578422207883903006 @acoloss],&#32;2026-12-04</span>) on a different quant, not the recipe's official FP8 weights. @phoenixone7: \"it was about 10 percent faster across the board\", and \"Turning MTP on boosts decode to about 195tok/s for a single stream on the patched build\". '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1578510597782249574 @phoenixone7],&#32;2026-12-04</span><br />'\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1578506964650950808 @phoenixone7],&#32;2026-12-04</span>",
+   "date__precision": "1",
+   "confirmed by": "phoenixone7"
+  },
+  {
+   "pagetitle": "Resizable BAR and BAR1 64 GB/Confirmation 1",
+   "page": "Resizable BAR and BAR1 64 GB",
+   "confirmed_by": "biller007",
+   "date": "2026-12-07",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "a card converted to the A100 VBIOS needed a 128 GB BAR1 to POST",
+   "notes": "Confirms the report by @kingsizexxxl that the A100 VBIOS needs about a 128 GB BAR, so a host that cannot handle huge BARs will only get you so far ('\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1571983445993979967 @kingsizexxxl],&#32;2026-11-16</span>): \"once converted mine needed a 128 bar to post\", and the machine he first used would not boot with it. '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1579467541938442327 @biller007],&#32;2026-12-07</span><br />'\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1579498602420768804 @biller007],&#32;2026-12-07</span>",
+   "date__precision": "1",
+   "confirmed by": "biller007"
   },
   {
    "pagetitle": "RIR fuse burn/Confirmation 1",
@@ -1073,6 +1193,42 @@
    "confirmed by": "port00"
   },
   {
+   "pagetitle": "Undervolting and power limits/Confirmation 6",
+   "page": "Undervolting and power limits",
+   "confirmed_by": "biller007",
+   "date": "2026-12-05",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "NDIV 78 (2,106 MHz): +46.2 % copy and +48.6 % sustained bandwidth over 1,512 MHz, 0 ECC errors and 0 Xids; gpu-unlock 3.0.0-beta and hbm_mclk on the stock 615.71.09 driver",
+   "notes": "Confirms NDIV 78 clean on the A100 VBIOS, first measured by @wakeupmbrc1 on two cross-flashed cards with a patched 615 driver ('\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1577112913666117683 @wakeupmbrc1],&#32;2026-12-01</span>). @biller007's A100-identity card passed a 76 GiB, 77-pattern memory test, a 10-minute soak with zero mismatches and five minutes of BF16 compute at NDIV 78, and he runs it daily. '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1578606313460600903 @biller007],&#32;2026-12-05</span><br />'\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1578765533783007265 @biller007],&#32;2026-12-05</span>",
+   "date__precision": "1",
+   "confirmed by": "biller007"
+  },
+  {
+   "pagetitle": "Undervolting and power limits/Confirmation 7",
+   "page": "Undervolting and power limits",
+   "confirmed_by": "alanoo",
+   "date": "2026-12-05",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "1 of his 4 cards passes memtest_vulkan at NDIV 78",
+   "notes": "Partly confirms NDIV 78 as a clean HBM clock, first measured on the A100 VBIOS by @wakeupmbrc1 ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1577112913666117683 @wakeupmbrc1],&#32;2026-12-01</span>). @alanoo's other three cards do not pass at 78 without errors (VBIOS not stated), and he warns that HBM is extremely temperature sensitive: what works in winter may not work in summer. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1578711983690350662 @alanoo],&#32;2026-12-05</span>",
+   "date__precision": "1",
+   "confirmed by": "alanoo"
+  },
+  {
+   "pagetitle": "Undervolting and power limits/Confirmation 8",
+   "page": "Undervolting and power limits",
+   "confirmed_by": "port00",
+   "date": "2026-12-07",
+   "cards": "",
+   "result": "Partly reproduced",
+   "numbers": "The same setup, in a screenshot only",
+   "notes": "Partly confirms about 1,400 MHz core at a +300 V/F offset and a 150 W limit, first reported by @nos1609 ('\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1579473885257007157 @nos1609],&#32;2026-12-07</span>). @port00: \"Yes this is what i am doing as well\". '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1579476597411684533 @port00],&#32;2026-12-07</span>",
+   "date__precision": "1",
+   "confirmed by": "port00"
+  },
+  {
    "pagetitle": "Unlock without bricking/Confirmation 1",
    "page": "Unlock without bricking",
    "confirmed_by": "mbelli",
@@ -1083,6 +1239,42 @@
    "notes": "Confirms the 48 GB reported on a gate-burned 10 GB card by @_orrorin ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1527286633643380797/1562446333682389124 @_orrorin],&#32;2026-10-21&#32;(CMP 170hx Clean Room Discussion server)</span>) under 40 GiB against 48 GiB: \"I've unlocked 2-10gb cards to 48gb too.\" More memory, he thinks, would need a Samsung-specific initialisation. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1524508154900254840/1572272159605399704 @mbelli],&#32;2026-11-17&#32;(CMP 170hx Clean Room Discussion server)</span>",
    "date__precision": "1",
    "confirmed by": "mbelli"
+  },
+  {
+   "pagetitle": "Unlock without bricking/Confirmation 10",
+   "page": "Unlock without bricking",
+   "confirmed_by": "kingsizexxxl",
+   "date": "2026-12-06",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "harder the more rows are burnt (no count posted)",
+   "notes": "Confirms Re-glitching a burned card is harder for many, under Temperature, settings and attempts, first reported by @biller007: \"it can be more difficult to get goldielocks\". '\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1578010738952372365 @biller007],&#32;2026-12-03</span> @kingsizexxxl, answering a member who gave up after about 20 hours: \"It's difficult the more rows are burnt\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1579137429820936417 @kingsizexxxl],&#32;2026-12-06</span>",
+   "date__precision": "1",
+   "confirmed by": "kingsizexxxl"
+  },
+  {
+   "pagetitle": "Unlock without bricking/Confirmation 11",
+   "page": "Unlock without bricking",
+   "confirmed_by": "mbelli",
+   "date": "2026-12-07",
+   "cards": "both",
+   "result": "Partly reproduced",
+   "numbers": "the same experience with defective masks on 10 GB cards; a re-glitch is needed on the 8 GB card",
+   "notes": "Partly confirms DISABLE fuses that did not fit the card: no brick, but GSP would not boot until a re-glitch, under Before the first burn on a glitched card, first reported by @honzapat_cz on the clean room server: \"So today I can confirm that burning incompatible DISABLE fuses will not brick the GPU.\" '\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1579498201545965675 @honzapat_cz],&#32;2026-12-07&#32;(CMP 170hx Clean Room Discussion server)</span> @mbelli: \"I assumed this from working with defective masks on 10gb cards, but good to know. The only caveat is you do have to re glitch which some cards seem to be resistant to after burns\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1579500682799489147 @mbelli],&#32;2026-12-07&#32;(CMP 170hx Clean Room Discussion server)</span>",
+   "date__precision": "1",
+   "confirmed by": "mbelli"
+  },
+  {
+   "pagetitle": "Unlock without bricking/Confirmation 12",
+   "page": "Unlock without bricking",
+   "confirmed_by": "zagitta",
+   "date": "2026-12-03",
+   "cards": "both",
+   "result": "Partly reproduced",
+   "numbers": "no measurement; the same risk from his own research",
+   "notes": "Partly confirms Driver updates and the firmware revocation fuses (Theory), under Do not do these, first posted by @zarquon3157: the fuse array carries version-revocation fields for the SEC2, PMU and GSP firmware. '\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1520424135849934961/1564379068244426783 @zarquon3157],&#32;2026-10-26&#32;(CMP 170hx Clean Room Discussion server)</span> @zagitta: \"from what I've researched they have anti-rollback fuses that controls the minimum version of each HS app\", so a driver update could ship an updated firmware blob and close the door. No member has reported a driver update that did this; the entry stays a theory. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1578055360986615869 @zagitta],&#32;2026-12-03</span>",
+   "date__precision": "1",
+   "confirmed by": "zagitta"
   },
   {
    "pagetitle": "Unlock without bricking/Confirmation 2",
@@ -1167,6 +1359,18 @@
    "notes": "Confirms the \"Where it goes\" bullet under Is the ground wire needed?, first reported by @lia_oc: \"Ground location doesn't matter as long as it's a ground\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1575121179243712554 @lia_oc],&#32;2026-11-25&#32;(CMP 170hx Clean Room Discussion server)</span> @oldangryandcynical: \"Ground it, any ground will do e.g. against the PCB screw mount\"; his first card took more than about 1,500 retries, and the second reached Goldilocks on the first try. '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1576324434162090085 @oldangryandcynical],&#32;2026-11-28</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1576221060968218694 @oldangryandcynical],&#32;2026-11-28</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1576325354706964733 @oldangryandcynical],&#32;2026-11-28</span>",
    "date__precision": "1",
    "confirmed by": "oldangryandcynical"
+  },
+  {
+   "pagetitle": "Unlock without bricking/Confirmation 9",
+   "page": "Unlock without bricking",
+   "confirmed_by": "bvls7857",
+   "date": "2026-12-06",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "no second Goldilocks after his first burns, about 20 h of tests",
+   "notes": "Confirms Re-glitching a burned card is harder for many, under Temperature, settings and attempts, first reported by @biller007: \"it can be more difficult to get goldielocks\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1578010738952372365 @biller007],&#32;2026-12-03</span> @bvls7857 burned everything except the device ID on his first glitch, then could not reach Goldilocks again with any temperature or settings profile, after about 20 hours of tests across an envelope built from his first run; he gave up. '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1578590582752944230 @bvls7857],&#32;2026-12-05</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1579136978270818474 @bvls7857],&#32;2026-12-06</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1579154967879749663 @bvls7857],&#32;2026-12-06</span>",
+   "date__precision": "1",
+   "confirmed by": "bvls7857"
   },
   {
    "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 1",
@@ -1289,6 +1493,18 @@
    "confirmed by": "port00"
   },
   {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 19",
+   "page": "Voltage-glitch unlock: practical tips",
+   "confirmed_by": "bvls7857",
+   "date": "2026-12-06",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "no second Goldilocks after his burns, about 20 h of tests",
+   "notes": "Confirms that a card is harder to glitch after FF burns, first reported by @kingsizexxxl ('\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572985464829509664 @kingsizexxxl],&#32;2026-11-19</span>): \"Each new row makes it harder in my experience\". @bvls7857 burned everything except the device ID in his first session, then could not reach Goldilocks again after about 20 hours of tests across temperatures and settings: \"I give up on re-glitching my card, no matter what temps or values profiles i use\". '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1579136978270818474 @bvls7857],&#32;2026-12-06</span><br />'\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1579154967879749663 @bvls7857],&#32;2026-12-06</span>",
+   "date__precision": "1",
+   "confirmed by": "bvls7857"
+  },
+  {
    "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 2",
    "page": "Voltage-glitch unlock (GA100VFI)",
    "confirmed_by": "zanooda",
@@ -1299,6 +1515,42 @@
    "notes": "Confirms the cards that do not reach Goldilocks, first reported by @fouvy. ('\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572657499562049680 @fouvy.],&#32;2026-11-18</span>): his first card went into Goldilocks without issues, the next one did not; with the pulses checked on NVVDD, \"i either get dsov=0 with bad CRC or dsov=1 only\". On 11-20 he reached Goldilocks with a v_dip then delay sweep, on which card is not stated. '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572892564389109801 @zanooda],&#32;2026-11-19</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1573074313014284319 @zanooda],&#32;2026-11-19</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1573075039333523580 @zanooda],&#32;2026-11-19</span>",
    "date__precision": "1",
    "confirmed by": "zanooda"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 20",
+   "page": "Voltage-glitch unlock: brick and failure reports",
+   "confirmed_by": "mbelli",
+   "date": "2026-12-07",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "no card count or readout; the same experience with defective masks on 10 GB cards",
+   "notes": "Matches the report by @honzapat_cz (2026-12-07, on both servers): after he had burned all memory and all TPCs enabled, some of them marked defective, his card refused to boot GSP but did not brick, and a second glitch with the correct records brought it back. '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1579498201545965675 @honzapat_cz],&#32;2026-12-07&#32;(CMP 170hx Clean Room Discussion server)</span> '\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1579498252259041382 @honzapat_cz],&#32;2026-12-07&#32;(CMP 170hx Clean Room Discussion server)</span> '\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1579498321649733783 @honzapat_cz],&#32;2026-12-07&#32;(CMP 170hx Clean Room Discussion server)</span> '\"`UNIQ--templatestyles-0000000D-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534370835220004885/1579498543994118257 @honzapat_cz],&#32;2026-12-07</span> @mbelli on the clean room server: \"I assumed this from working with defective masks on 10gb cards, but good to know.\" His caveat: you have to glitch again, which some cards resist after burns. '\"`UNIQ--templatestyles-0000000E-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1579500682799489147 @mbelli],&#32;2026-12-07&#32;(CMP 170hx Clean Room Discussion server)</span>",
+   "date__precision": "1",
+   "confirmed by": "mbelli"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 21",
+   "page": "Voltage-glitch unlock: the A100 identity route",
+   "confirmed_by": "biller007",
+   "date": "2026-12-05",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "NDIV 78 (2106 MHz): 46.2 percent more copy and 48.6 percent more sustained bandwidth than at 1512 MHz, 0 ECC errors, 0 Xids (gpu-unlock 3.0.0-beta and hbm_mclk on the stock 615.71.09 driver)",
+   "notes": "Confirms HBM at NDIV 78 on a card with the A100 VBIOS, first reported by @wakeupmbrc1 on two cross-flashed cards with a patched 615 driver, clean at NDIV 78 on both. '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1577112913666117683 @wakeupmbrc1],&#32;2026-12-01</span> @biller007, on his card converted to the A100 identity: at NDIV 78 it passed a 76 GiB, 77-pattern memory test and a 10-minute soak with zero mismatches, with zero ECC errors and zero Xids. '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1578606313460600903 @biller007],&#32;2026-12-05</span><br />'\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1578765533783007265 @biller007],&#32;2026-12-05</span>",
+   "date__precision": "1",
+   "confirmed by": "biller007"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 22",
+   "page": "Voltage-glitch unlock: the A100 identity route",
+   "confirmed_by": "alanoo",
+   "date": "2026-12-05",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "1 of his 4 cards passes memtest_vulkan at NDIV 78",
+   "notes": "Partly confirms HBM at NDIV 78, first reported by @wakeupmbrc1 on two cross-flashed cards with the A100 VBIOS, clean at NDIV 78 on both. '\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1577112913666117683 @wakeupmbrc1],&#32;2026-12-01</span> @alanoo: HBM is very temperature sensitive, and \"only one of my 4 cards could pass memtest_vulkan at 78\". Which VBIOS his cards run was not stated. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1578711983690350662 @alanoo],&#32;2026-12-05</span>",
+   "date__precision": "1",
+   "confirmed by": "alanoo"
   },
   {
    "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 3",

@@ -8,7 +8,7 @@
   {
    "table": "Recipe",
    "url": "https://cmp.wiki/data/Recipe.json",
-   "count": 54,
+   "count": 58,
    "fields": [
     "pagetitle",
     "page",
@@ -73,7 +73,7 @@
   {
    "table": "Confirmation",
    "url": "https://cmp.wiki/data/Confirmation.json",
-   "count": 118,
+   "count": 139,
    "fields": [
     "pagetitle",
     "page",

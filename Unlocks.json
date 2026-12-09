@@ -177,7 +177,7 @@
    "variant": "both",
    "steps_page": "Resizable BAR and BAR1 64 GB",
    "download": "",
-   "status": "Reported",
+   "status": "Proven",
    "source": "https://github.com/amoghmunikote/cmpunlocker",
    "driver version": "cmpunlocker-patched driver",
    "unlock build": "amoghmunikote/cmpunlocker (bar1-resize-unlock.patch, credit asm64-hooligan / JP)",
