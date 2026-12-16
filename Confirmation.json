@@ -14,7 +14,7 @@
   "notes"
  ],
  "keys": "Row keys match the names in \"fields\" (underscores, for example decode_tps). The older spelling with a space (\"decode tps\") is kept in every row with the same value, so existing readers keep working.",
- "count": 139,
+ "count": 156,
  "rows": [
   {
    "pagetitle": "32 GB cards (subsystem 10de:1586)/Confirmation 1",
@@ -87,6 +87,18 @@
    "notes": "Confirms that the A100 VBIOS runs a card past the retail A100's 108 SMs, reported by @danske1 (\"Yeah, I'm running A100 bios with 126SMs\"). '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1575426800538882069 @danske1],&#32;2026-11-26</span> @lia_oc, asked how many SMs her first cross-flashed card has: \"126\", \"/ 80gb\". '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1575289256220299285 @lia_oc],&#32;2026-11-25</span><br />'\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1575289297169285293 @lia_oc],&#32;2026-11-25</span>",
    "date__precision": "1",
    "confirmed by": "lia_oc"
+  },
+  {
+   "pagetitle": "Benchmarks/Confirmation 1",
+   "page": "Benchmarks",
+   "confirmed_by": "deejay9983",
+   "date": "2026-12-08",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "About 209.4 TFLOPS BF16 sustained on a 110-SM card; power is the limiting factor",
+   "notes": "Confirms that sustained GEMM on a 110-SM card at 80 GB falls well below the short MMA figures, first reported by @ericzhang4498 (FP16 210 and BF16 244 TFLOPS in a 10 s CUTLASS GEMM at 250 W, 320 to 322 in direct MMA, core clock 1,020 to 1,170 MHz) ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1579919543357280373 @ericzhang4498],&#32;2026-12-08</span>). @deejay9983: \"Just ran it.  got roughly the same results.   Power is the limiting factor.\" Whether his run was at 200 or 250 W was not stated. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1579922051882295326 @deejay9983],&#32;2026-12-08</span>",
+   "date__precision": "1",
+   "confirmed by": "deejay9983"
   },
   {
    "pagetitle": "Buying/Confirmation 1",
@@ -183,6 +195,18 @@
    "notes": "Four stock, unmodded cards using allover326/deepseek-v4-cmp170hx (linked by regaly). Decode is below the repo's 98.1 tok/s. '\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1546283455204040726 @cmdrwaka324],&#32;2026-09-06</span><br />'\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1528826330454429706/1546292970301562940 @reggie7756],&#32;2026-09-06</span>",
    "date__precision": "1",
    "confirmed by": "cmdrwaka324"
+  },
+  {
+   "pagetitle": "DeepSeek V4.1 Flash 1214 on 4x 8 GB at 80 GB (domrockt vLLM FP8 host KV)/Confirmation 1",
+   "page": "DeepSeek V4.1 Flash 1214 on 4x 8 GB at 80 GB (domrockt vLLM FP8 host KV)",
+   "confirmed_by": "shirogeek",
+   "date": "2026-12-15",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "About 450 tok/s on real projects, 580+ tok/s on standard benchmarks; engine, quant and cards not stated; with NVLink",
+   "notes": "Partly confirms the run of @domrockt2, DeepSeek V4.1 Flash 1214 in its original FP8 release on four cards at 80 GB, 526 tok/s on code and 441 on average for one stream ('\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1582401984185499700 @domrockt2],&#32;2026-12-15</span>). @shirogeek, who started on the model the day before: \"I have similar numbers as you\", then \"I have nvlink as well\", about 450 tok/s on actual real projects and 580+ tok/s on standard benchmarks. He did not say which engine, quant or cards he runs, so this is a matching result, not a confirmed run of this repo. '\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1582389000012959908 @shirogeek],&#32;2026-12-15</span> '\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1582390761838612551 @shirogeek],&#32;2026-12-15</span> '\"`UNIQ--templatestyles-0000000D-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1582396414389129227 @shirogeek],&#32;2026-12-15</span> '\"`UNIQ--templatestyles-0000000E-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1582396530424549417 @shirogeek],&#32;2026-12-15</span>",
+   "date__precision": "1",
+   "confirmed by": "shirogeek"
   },
   {
    "pagetitle": "DeepSeek V4.1 Flash on 2x 8 GB plus 1x 10 GB (AlexBrandes A4NX 2.2 bpw PP3)/Confirmation 1",
@@ -339,6 +363,18 @@
    "notes": "Confirms the reading first posted by @kingsizexxxl ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1574797649398468631 @kingsizexxxl],&#32;2026-11-24&#32;(CMP 170hx Clean Room Discussion server)</span>) that ECC_EN and ECC_EN_CONTROL are both already burned to 1 on a CMP card, so effective ECC is off (see the ECC fuse fields section): \"I have an independent second dump with exactly this state.\" This confirms the fuse reading, not the software ECC of Confirmation 1. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1574799585757499474 @akuchen_66498],&#32;2026-11-24&#32;(CMP 170hx Clean Room Discussion server)</span>",
    "date__precision": "1",
    "confirmed by": "akuchen_66498"
+  },
+  {
+   "pagetitle": "ECC/Confirmation 3",
+   "page": "ECC",
+   "confirmed_by": "alanoo",
+   "date": "2026-12-14",
+   "cards": "",
+   "result": "Reproduced",
+   "numbers": "One more card reading the same state: both ECC bits at 1, ECC off (no dump or card variant posted)",
+   "notes": "Confirms the reading first posted by @kingsizexxxl ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1574797649398468631 @kingsizexxxl],&#32;2026-11-24&#32;(CMP 170hx Clean Room Discussion server)</span>) and repeated by @akuchen_66498 in Confirmation 2 ('\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1574799585757499474 @akuchen_66498],&#32;2026-11-24&#32;(CMP 170hx Clean Room Discussion server)</span>) that ECC_EN and ECC_EN_CONTROL are both already burned to 1 on a CMP card, so effective ECC is off. Replying to the second dump: \"I do have one card reading just the same here too\". This confirms the fuse reading only. '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1581981819954274315 @alanoo],&#32;2026-12-14&#32;(CMP 170hx Clean Room Discussion server)</span>",
+   "date__precision": "1",
+   "confirmed by": "alanoo"
   },
   {
    "pagetitle": "Fans and ducts/Confirmation 1",
@@ -761,6 +797,18 @@
    "confirmed by": "ju5t5omedude"
   },
   {
+   "pagetitle": "Memory errors and ECC/Confirmation 1",
+   "page": "Memory errors and ECC",
+   "confirmed_by": "gnasherrr",
+   "date": "2026-12-14",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "vhbm 1,250 mV plus stock A100 timings on the CMP VBIOS: about 95 % of the HBM clock gain, NDIV 80 or more on his cards; no HBMVDD reading of both VBIOS images posted",
+   "notes": "Partly confirms the point of @mellojello_ that the A100 VBIOS raises HBMVDD from 1.2 V to 1.25 V ('\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1577228660216307796 @mellojello_],&#32;2026-12-01</span>), one side of the contested list on why the A100 VBIOS clocks HBM higher. @gnasherrr: \"1.25v is default for a100 bios\", and setting 1,250 mV with the stock A100 timings on the CMP VBIOS gave \"95% of the oc gain\". He set the voltage in software rather than measuring it on both images, so the strap question raised by @dalzyyy in the same list stays open. '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1581975797374132235 @gnasherrr],&#32;2026-12-14</span> '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1581983720527626271 @gnasherrr],&#32;2026-12-14</span>",
+   "date__precision": "1",
+   "confirmed by": "gnasherrr"
+  },
+  {
    "pagetitle": "Memory unlock on the 10 GB card/Confirmation 1",
    "page": "Memory unlock on the 10 GB card",
    "confirmed_by": "mbelli",
@@ -783,6 +831,42 @@
    "notes": "Agrees with mrpandagod's reading that the middle bridge is active and both side bridges are passive ('\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1571461459949527174 @djpandaman],&#32;2026-11-15</span>): DaLZy says the refclk only comes from the middle bridge and the left and right connectors have no 3.3 V, from the schematic. Partly, because it is a schematic reading and not a measured bridge; whether A100 bridges are passive is still contested on the page. '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1576287882610745499 @dalzyyy],&#32;2026-11-28</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1576287912407072909 @dalzyyy],&#32;2026-11-28</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1576288326489743585 @dalzyyy],&#32;2026-11-28</span>",
    "date__precision": "1",
    "confirmed by": "dalzyyy"
+  },
+  {
+   "pagetitle": "NVLink/Confirmation 2",
+   "page": "NVLink",
+   "confirmed_by": "shirogeek",
+   "date": "2026-12-12",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "six glitched cards in three NVLink pairs; U11 VIN and VOUT shorted on one card of each pair, no other NVLink part fitted; links up once every bridge was fully seated",
+   "notes": "Confirms the link trained with only a 3.3 V jumper across U11 and none of the resistors, first reported by @onemillionkates: \"a confirmed working link, tested bw, etc. with literally just 1 jumper wire\", the hardware work being \"just providing 3v3 to the middle bridge\" ('\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1571979522448957480 @onemillionkates],&#32;2026-11-16</span> '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1571980726939815957 @onemillionkates],&#32;2026-11-16</span>). @shirogeek shorted the U11 in and out pads on one card of every pair; at first every link read inactive because a printed back panel kept one bridge per pair from seating, and after he trimmed clearance \"Nvlink is working\". '\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1581327910592315423 @shirogeek],&#32;2026-12-12</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1581420910458441932 @shirogeek],&#32;2026-12-12</span>",
+   "date__precision": "1",
+   "confirmed by": "shirogeek"
+  },
+  {
+   "pagetitle": "NVLink/Confirmation 3",
+   "page": "NVLink",
+   "confirmed_by": "sczhengyabin",
+   "date": "2026-12-10",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "nvlink NVL 4x verified on a pair with two bridges; the only board change was the U11 part, a GS7612S5MA-R (\"only U11 part\"); about 5 % faster in vLLM TP2 on two Qwen models",
+   "notes": "Confirms that U11 alone, with no other NVLink part, is enough for a link to train, first reported by @onemillionkates with a jumper in U11's place ('\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1571979522448957480 @onemillionkates],&#32;2026-11-16</span>). @sczhengyabin fitted the real U11 part instead of a jumper and changed nothing else; his VBIOS, device ID and link bandwidth were not stated in text. '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1580427312158085180 @sczhengyabin],&#32;2026-12-10</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1580468134803153009 @sczhengyabin],&#32;2026-12-10</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1580468505831153717 @sczhengyabin],&#32;2026-12-10</span>",
+   "date__precision": "1",
+   "confirmed by": "sczhengyabin"
+  },
+  {
+   "pagetitle": "NVLink/Confirmation 4",
+   "page": "NVLink",
+   "confirmed_by": "yuuki_yuri",
+   "date": "2026-12-09",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "two 8 GB cards converted to the A100 identity, three stock bridges, Windows in TCC mode with the stock 581.80 driver: all 12 links per card active at 25 GB/s per link; a short CUDA test measured about 281 GB/s each way and 529.44 GB/s both ways at once",
+   "notes": "Confirms NVLink between two voltage-glitched 8 GB cards, first shown in the GA100VFI write-up (NV12 between two cards, no bandwidth figure; '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: repo [https://github.com/kate-land/ga100vfi github.com/kate-land/ga100vfi] by kate-land on GitHub,&#32;2026-11-10</span>) and reported by @onemillionkates as a tested link whose bandwidth \"lined up with the full link rate\", without a figure ('\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1571979522448957480 @onemillionkates],&#32;2026-11-16</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1572015000959062149 @onemillionkates],&#32;2026-11-16</span>). This is the first bandwidth readout from a pair. '\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1580249983767154799 @yuuki_yuri],&#32;2026-12-09</span>",
+   "date__precision": "1",
+   "confirmed by": "yuuki_yuri"
   },
   {
    "pagetitle": "Other CMP cards and other NVIDIA GPUs/Confirmation 1",
@@ -939,6 +1023,18 @@
    "notes": "Confirms about four cards per 1,600 W PSU (first reported by @okrasit., four cards at a 300 W cap on one 1,600 W PSU '\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1556772848041988238 @okrasit.],&#32;2026-10-05</span>). '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1556772789510344801 @n2dcrypt],&#32;2026-10-05</span>",
    "date__precision": "1",
    "confirmed by": "n2dcrypt"
+  },
+  {
+   "pagetitle": "Printable shrouds and ducts/Confirmation 1",
+   "page": "Printable shrouds and ducts",
+   "confirmed_by": "cibernox",
+   "date": "2026-12-10",
+   "cards": "",
+   "result": "Reproduced",
+   "numbers": "One Arctic P12 Pro per pair pushing from the back plus one pulling from the front: about 8 C lower than push alone, 65-67 C on four cards at a sustained 175 W while mining",
+   "notes": "Confirms the point of @reala7096 that one fan at the front plus one at the back is more than enough where one 120 mm fan alone barely cools the cards (two cards below 70 C and a third at 74 C at 180 W in his case) ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1551982665958162566 @reala7096],&#32;2026-09-22</span>). @cibernox added a second fan pulling from the front of each pair of cards: \"Temps have improved significantly, around 8°C lower\", then all cards at 65-67 C under full load. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534370835220004885/1580631232729976984 @cibernox],&#32;2026-12-10</span> '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534370835220004885/1580718370905391256 @cibernox],&#32;2026-12-10</span>",
+   "date__precision": "1",
+   "confirmed by": "cibernox"
   },
   {
    "pagetitle": "Quantization on the 170HX/Confirmation 1",
@@ -1277,6 +1373,18 @@
    "confirmed by": "zagitta"
   },
   {
+   "pagetitle": "Unlock without bricking/Confirmation 13",
+   "page": "Unlock without bricking",
+   "confirmed_by": "alanoo",
+   "date": "2026-12-14",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "ECC_EN (bit 28) = 1 and ECC_EN_CONTROL (bit 29) = 1, no hardware ECC; no dump posted",
+   "notes": "Confirms the reading under Do not burn ECC_EN_CONTROL, posted by @akuchen_66498 on the clean room server as an independent second dump: both ECC bits read 1 and ECC is off ('\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1574799585757499474 @akuchen_66498],&#32;2026-11-24&#32;(CMP 170hx Clean Room Discussion server)</span>). @alanoo, replying to that dump: \"I do have one card reading just the same here too\". On 12-15 he wrote that the stock 8 GB card he lost on 12-14 had bits 28 and 29 already burned to 1, so no hardware ECC. Whether any fuse route turns ECC on is still contested. '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1581981819954274315 @alanoo],&#32;2026-12-14&#32;(CMP 170hx Clean Room Discussion server)</span> '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1582340847503147010 @alanoo],&#32;2026-12-15</span>",
+   "date__precision": "1",
+   "confirmed by": "alanoo"
+  },
+  {
    "pagetitle": "Unlock without bricking/Confirmation 2",
    "page": "Unlock without bricking",
    "confirmed_by": "68x0",
@@ -1553,6 +1661,90 @@
    "confirmed by": "alanoo"
   },
   {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 23",
+   "page": "Voltage-glitch unlock: practical tips",
+   "confirmed_by": "plean.",
+   "date": "2026-12-14",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "his fourth card, which read only under (DSOV 1, CRC 0x55) or lost/poison, into Goldilocks after well over 10K shots, using the posted notes",
+   "notes": "Confirms that @nosslint's notes got a card that read only under or lost/poison into Goldilocks, first reported by @nosslint on his own stubborn card (126-128 SMs) on 12-14, with the notes posted as a text file. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1581997563907805206 @nosslint],&#32;2026-12-14</span> '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1582004140408709200 @nosslint],&#32;2026-12-14</span> @plean. had the same pattern on his fourth card (\"only is hitting DSOV1 and lost/poison nothing else\"), then: \"What an amazing shout ended up working for my stubborn card after well over 10K shots\". '\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1581802736154841208 @plean.],&#32;2026-12-13</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1582147180272029788 @plean.],&#32;2026-12-14</span>",
+   "date__precision": "1",
+   "confirmed by": "plean."
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 24",
+   "page": "Voltage-glitch unlock: practical tips",
+   "confirmed_by": "luminarymatt",
+   "date": "2026-12-14",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "last card into Goldilocks after over 11k under shots, using the posted notes",
+   "notes": "Confirms that @nosslint's notes got a card that read only under into Goldilocks, first reported by @nosslint on his own stubborn card (126-128 SMs) on 12-14, with the notes posted as a text file. '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1581997563907805206 @nosslint],&#32;2026-12-14</span> '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1582004140408709200 @nosslint],&#32;2026-12-14</span> @luminarymatt: \"This helped get our last card in goldilocks after over 11k under shots\". '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1582154285276336201 @luminarymatt],&#32;2026-12-14</span>",
+   "date__precision": "1",
+   "confirmed by": "luminarymatt"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 25",
+   "page": "Voltage-glitch unlock: results and finished cards",
+   "confirmed_by": "deejay9983",
+   "date": "2026-12-08",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "about 209.4 TFLOPS BF16 sustained on a 110-SM card; power is the limiting factor",
+   "notes": "Confirms that sustained GEMM on 80 GB cards falls well below the short MMA figures, first reported by @ericzhang4498 on a 110-SM, 80 GB card at 250 W (sustained CUTLASS GEMM FP16 210 and BF16 244 TFLOPS, core clock 1020-1170 MHz, against 322 and 320 TFLOPS in direct MMA). '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1579919543357280373 @ericzhang4498],&#32;2026-12-08</span> '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1580071968496160874 @ericzhang4498],&#32;2026-12-09</span> @deejay9983 ran the same test: \"got roughly the same results\", and \"Power is the limiting factor\". '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1579922051882295326 @deejay9983],&#32;2026-12-08</span>",
+   "date__precision": "1",
+   "confirmed by": "deejay9983"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 26",
+   "page": "Voltage-glitch unlock: the A100 identity route",
+   "confirmed_by": "dimon_91153",
+   "date": "2026-12-15",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "card gone after the device-ID burn with no VBIOS flash; it appeared again with the PCIe slot set to Gen1 in the BIOS",
+   "notes": "Confirms the recovery first reported by @aceshigh555: his card was gone from lspci after the device-ID burn without a VBIOS flash, and \"switching to PCIe 1 made it appear on lspci\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1579522928892973067 @aceshigh555],&#32;2026-12-07</span> @dimon_91153 burned the device-ID change without a VBIOS flash, the card was gone after a reboot, and on @matstatman's advice to set the slot to Gen1 in the BIOS: \"Yes, the card has appeared\". '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1582386525499424841 @dimon_91153],&#32;2026-12-15</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1582387678576648193 @matstatman],&#32;2026-12-15</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1582392091361935522 @dimon_91153],&#32;2026-12-15</span>",
+   "date__precision": "1",
+   "confirmed by": "dimon_91153"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 27",
+   "page": "Voltage-glitch unlock: the A100 identity route",
+   "confirmed_by": "lia_oc",
+   "date": "2026-12-10",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "NDIV 70 on the A100 VBIOS through 170tune taught the A100 device ID",
+   "notes": "Confirms memory overclocking through 170tune at NDIV 70 on a card flashed to the A100 VBIOS, first reported by @ichundes on the clean room server. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1527286633643380797/1571437563980292156 @ichundes],&#32;2026-11-15&#32;(CMP 170hx Clean Room Discussion server)</span> @lia_oc: \"I run NDIV 70 this way\", with the A100 VBIOS; \"170tune works, you just need clanker to recognize a100 id\". '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1580638097425829909 @lia_oc],&#32;2026-12-10</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1580638111661031628 @lia_oc],&#32;2026-12-10</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1580638217034530908 @lia_oc],&#32;2026-12-10</span>",
+   "date__precision": "1",
+   "confirmed by": "lia_oc"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 28",
+   "page": "Voltage-glitch unlock: the A100 identity route",
+   "confirmed_by": "gnasherrr",
+   "date": "2026-12-14",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "every one of his cards at NDIV 80 or more (2160 MHz and up) on the CMP VBIOS, with vhbm at 1.25 V and A100 timings set in software; MIG and row remapping work there",
+   "notes": "Partly matches @busulle's view of 12-02 that the A100 VBIOS is \"a bad idea if you want max clock and memory speeds\", and that the CMP VBIOS avoids the irreversible steps. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1577757480254050385 @busulle],&#32;2026-12-02</span> @gnasherrr reached his clocks on the CMP VBIOS only after raising the HBM voltage and loading A100 timings in software, which busulle's view did not include, and he names what the CMP VBIOS lacks (GPU Direct Storage, and vGPU, untried). Which VBIOS to run stays argued on the page. '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1581873486333477008 @gnasherrr],&#32;2026-12-14</span><br />'\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1582070787823898715 @gnasherrr],&#32;2026-12-14</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1582074425933832294 @gnasherrr],&#32;2026-12-14</span>",
+   "date__precision": "1",
+   "confirmed by": "gnasherrr"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 29",
+   "page": "Voltage-glitch unlock: practical tips",
+   "confirmed_by": "nosslint",
+   "date": "2026-12-15",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "used the CMP-Pogo jig for his cards; quite easy, with glue for firm contact",
+   "notes": "Confirms that the CMP-Pogo jig works for the glitch wiring, first reported by @deejay9983, who glitched 5 cards with it (\"the jig does work\"). '\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1579925999397904558 @deejay9983],&#32;2026-12-08</span> @nosslint: \"I used this CMP Pogo for my cards, was quite easy\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1582312032789598379 @nosslint],&#32;2026-12-15</span>",
+   "date__precision": "1",
+   "confirmed by": "nosslint"
+  },
+  {
    "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 3",
    "page": "Voltage-glitch unlock (GA100VFI)",
    "confirmed_by": "furygrim",
@@ -1563,6 +1755,18 @@
    "notes": "Confirms the cards that do not reach Goldilocks, first reported by @fouvy. ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1572657499562049680 @fouvy.],&#32;2026-11-18</span>): two of his cards were done without issues, the third \"can’t get a hit, not a single dsov=0 crc=0x55\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1573063471732494357 @furygrim],&#32;2026-11-19</span>",
    "date__precision": "1",
    "confirmed by": "furygrim"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 30",
+   "page": "Voltage-glitch unlock: practical tips",
+   "confirmed_by": "christopherbd",
+   "date": "2026-12-15",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "two cards done with the pogo kit, 110 and 128 SMs",
+   "notes": "Confirms that the CMP-Pogo jig works for the glitch wiring, first reported by @deejay9983, who glitched 5 cards with it (\"the jig does work\"). '\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1579925999397904558 @deejay9983],&#32;2026-12-08</span> @christopherbd: \"i also used the pogo kit to do my two cards, got 110sm and 128sm on my two. super easy process\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1582416055647871088 @christopherbd],&#32;2026-12-15</span>",
+   "date__precision": "1",
+   "confirmed by": "christopherbd"
   },
   {
    "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 4",
