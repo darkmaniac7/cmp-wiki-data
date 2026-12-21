@@ -14,7 +14,7 @@
   "notes"
  ],
  "keys": "Row keys match the names in \"fields\" (underscores, for example decode_tps). The older spelling with a space (\"decode tps\") is kept in every row with the same value, so existing readers keep working.",
- "count": 156,
+ "count": 158,
  "rows": [
   {
    "pagetitle": "32 GB cards (subsystem 10de:1586)/Confirmation 1",
@@ -941,6 +941,18 @@
    "confirmed by": "catchyuser"
   },
   {
+   "pagetitle": "P-states and idle power/Confirmation 5",
+   "page": "P-states and idle power",
+   "confirmed_by": "princess_melie",
+   "date": "2026-12-18",
+   "cards": "",
+   "result": "Reproduced",
+   "numbers": "Idle draw rose from 30-40 W to 60 W as a card with no cooling heated up (a screenshot); no temperatures given in text",
+   "notes": "Reproduces the rise of idle power with temperature first reported by @markshowa, about 26 W with the core near 30 C and the HBM at 45 C against about 50 W at 70 C ('\"`UNIQ--templatestyles-00000005-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1568335664741883996 @markshowa],&#32;2026-11-06</span>). @princess_melie: \"With no cooling, the GPU's idle power consumption increases from 30-40 W to 60 W as it heats up. Positive feedback.\" '\"`UNIQ--templatestyles-00000007-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534543856006332586/1583587687397593220 @princess_melie],&#32;2026-12-18</span>",
+   "date__precision": "1",
+   "confirmed by": "princess_melie"
+  },
+  {
    "pagetitle": "P2P/Confirmation 1",
    "page": "P2P",
    "confirmed_by": "ghostinthedatacenter_87281",
@@ -1767,6 +1779,18 @@
    "notes": "Confirms that the CMP-Pogo jig works for the glitch wiring, first reported by @deejay9983, who glitched 5 cards with it (\"the jig does work\"). '\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695328008638516/1579925999397904558 @deejay9983],&#32;2026-12-08</span> @christopherbd: \"i also used the pogo kit to do my two cards, got 110sm and 128sm on my two. super easy process\". '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518695289278566450/1582416055647871088 @christopherbd],&#32;2026-12-15</span>",
    "date__precision": "1",
    "confirmed by": "christopherbd"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 31",
+   "page": "Voltage-glitch unlock: practical tips",
+   "confirmed_by": "djpandaman",
+   "date": "2026-12-17",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "no settings of his own posted; says the 69-card data lines up with everything he has seen",
+   "notes": "Agrees with the distribution of Goldilocks settings that @flux6349 recorded on 69 of the 71 cards he unlocked (most often 344 mV, vr 780, one pulse with pw 78 to 93, no delay). '\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1581531645360480389 @flux6349],&#32;2026-12-13</span> @djpandaman: \"the data lines up with everything i've seen\". He posted no settings of his own, so this is agreement from what he has seen, not a second data set. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1583058973064691762 @djpandaman],&#32;2026-12-17</span>",
+   "date__precision": "1",
+   "confirmed by": "djpandaman"
   },
   {
    "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 4",
