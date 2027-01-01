@@ -14,7 +14,7 @@
   "notes"
  ],
  "keys": "Row keys match the names in \"fields\" (underscores, for example decode_tps). The older spelling with a space (\"decode tps\") is kept in every row with the same value, so existing readers keep working.",
- "count": 158,
+ "count": 162,
  "rows": [
   {
    "pagetitle": "32 GB cards (subsystem 10de:1586)/Confirmation 1",
@@ -207,6 +207,30 @@
    "notes": "Partly confirms the run of @domrockt2, DeepSeek V4.1 Flash 1214 in its original FP8 release on four cards at 80 GB, 526 tok/s on code and 441 on average for one stream ('\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1582401984185499700 @domrockt2],&#32;2026-12-15</span>). @shirogeek, who started on the model the day before: \"I have similar numbers as you\", then \"I have nvlink as well\", about 450 tok/s on actual real projects and 580+ tok/s on standard benchmarks. He did not say which engine, quant or cards he runs, so this is a matching result, not a confirmed run of this repo. '\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1582389000012959908 @shirogeek],&#32;2026-12-15</span> '\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1582390761838612551 @shirogeek],&#32;2026-12-15</span> '\"`UNIQ--templatestyles-0000000D-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1582396414389129227 @shirogeek],&#32;2026-12-15</span> '\"`UNIQ--templatestyles-0000000E-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1582396530424549417 @shirogeek],&#32;2026-12-15</span>",
    "date__precision": "1",
    "confirmed by": "shirogeek"
+  },
+  {
+   "pagetitle": "DeepSeek V4.1 Flash 1214 on 4x 8 GB at 80 GB (domrockt vLLM FP8 host KV)/Confirmation 2",
+   "page": "DeepSeek V4.1 Flash 1214 on 4x 8 GB at 80 GB (domrockt vLLM FP8 host KV)",
+   "confirmed_by": "danske1",
+   "date": "2026-12-27",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "No numbers posted; PCIe Gen4 x4 links",
+   "notes": "Partly confirms @domrockt2's repo for DeepSeek V4.1 Flash on four cards at 80 GB ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: repo [https://github.com/domrockt/dsv41-sm80-hostkv github.com/domrockt/dsv41-sm80-hostkv] by domrockt on GitHub,&#32;posted by&#32;[https://discord.com/channels/1518634379604136178/1518692084729511967/1582668321503973417 @domrockt2],&#32;2026-12-16</span>): @danske1 ran it with an uncensored build of DeepSeek V4.1 and was surprised how fast it is \"Even though i'm running gen4 x4\". They did not post speeds, the number of cards or the exact checkpoint, so this confirms that the repo runs for a second owner, not its figures. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1586658822322393179 @danske1],&#32;2026-12-27</span>",
+   "date__precision": "1",
+   "confirmed by": "danske1"
+  },
+  {
+   "pagetitle": "DeepSeek V4.1 Flash 1214 on 4x 8 GB at 80 GB (domrockt vLLM FP8 host KV)/Confirmation 3",
+   "page": "DeepSeek V4.1 Flash 1214 on 4x 8 GB at 80 GB (domrockt vLLM FP8 host KV)",
+   "confirmed_by": "trustinter",
+   "date": "2026-12-27",
+   "cards": "8 GB",
+   "result": "Partly reproduced",
+   "numbers": "No numbers posted",
+   "notes": "Partly confirms @domrockt2's repo for DeepSeek V4.1 Flash on four cards at 80 GB ('\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: repo [https://github.com/domrockt/dsv41-sm80-hostkv github.com/domrockt/dsv41-sm80-hostkv] by domrockt on GitHub,&#32;posted by&#32;[https://discord.com/channels/1518634379604136178/1518692084729511967/1582668321503973417 @domrockt2],&#32;2026-12-16</span>): in the thread about the repo @trustinter wrote that they are \"using it well too\". No speeds, cards, links or checkpoint were posted, so this confirms only that the repo runs for another owner. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1586752129362559089 @trustinter],&#32;2026-12-27</span>",
+   "date__precision": "1",
+   "confirmed by": "trustinter"
   },
   {
    "pagetitle": "DeepSeek V4.1 Flash on 2x 8 GB plus 1x 10 GB (AlexBrandes A4NX 2.2 bpw PP3)/Confirmation 1",
@@ -839,8 +863,8 @@
    "date": "2026-12-12",
    "cards": "8 GB",
    "result": "Reproduced",
-   "numbers": "six glitched cards in three NVLink pairs; U11 VIN and VOUT shorted on one card of each pair, no other NVLink part fitted; links up once every bridge was fully seated",
-   "notes": "Confirms the link trained with only a 3.3 V jumper across U11 and none of the resistors, first reported by @onemillionkates: \"a confirmed working link, tested bw, etc. with literally just 1 jumper wire\", the hardware work being \"just providing 3v3 to the middle bridge\" ('\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1571979522448957480 @onemillionkates],&#32;2026-11-16</span> '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1571980726939815957 @onemillionkates],&#32;2026-11-16</span>). @shirogeek shorted the U11 in and out pads on one card of every pair; at first every link read inactive because a printed back panel kept one bridge per pair from seating, and after he trimmed clearance \"Nvlink is working\". '\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1581327910592315423 @shirogeek],&#32;2026-12-12</span><br />'\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1581420910458441932 @shirogeek],&#32;2026-12-12</span>",
+   "numbers": "six glitched cards in three NVLink pairs; U11 VIN and VOUT shorted on one card of each pair, no other NVLink part fitted; links up once every bridge was fully seated; two weeks almost 24/7 at 25 GB/s per link with 3 error-counter events (2026-12-30)",
+   "notes": "Confirms the link trained with only a 3.3 V jumper across U11 and none of the resistors, first reported by @onemillionkates: \"a confirmed working link, tested bw, etc. with literally just 1 jumper wire\", the hardware work being \"just providing 3v3 to the middle bridge\" ('\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1571979522448957480 @onemillionkates],&#32;2026-11-16</span> '\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1571980726939815957 @onemillionkates],&#32;2026-11-16</span>). @shirogeek shorted the U11 in and out pads on one card of every pair; at first every link read inactive because a printed back panel kept one bridge per pair from seating, and after he trimmed clearance \"Nvlink is working\". '\"`UNIQ--templatestyles-0000000D-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1581327910592315423 @shirogeek],&#32;2026-12-12</span><br />'\"`UNIQ--templatestyles-0000000E-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1581420910458441932 @shirogeek],&#32;2026-12-12</span><br />Discord, 2026-12-30: with only that short, all their cards have run models almost 24/7 for at least two weeks. All links come up at 25 GB/s and carry traffic during inference. The NVLink error counter went up three times in those two weeks, with no effect on results, speed or reliability. The bridges are OEM parts bought used. \"Only one card powering the bridge is enough for it to work.\" '\"`UNIQ--templatestyles-0000000F-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1587796469971296307 @shirogeek],&#32;2026-12-30</span><br />'\"`UNIQ--templatestyles-00000010-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1587849277873594470 @shirogeek],&#32;2026-12-30</span>",
    "date__precision": "1",
    "confirmed by": "shirogeek"
   },
@@ -1791,6 +1815,30 @@
    "notes": "Agrees with the distribution of Goldilocks settings that @flux6349 recorded on 69 of the 71 cards he unlocked (most often 344 mV, vr 780, one pulse with pw 78 to 93, no delay). '\"`UNIQ--templatestyles-00000006-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1581531645360480389 @flux6349],&#32;2026-12-13</span> @djpandaman: \"the data lines up with everything i've seen\". He posted no settings of his own, so this is agreement from what he has seen, not a second data set. '\"`UNIQ--templatestyles-00000008-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1583058973064691762 @djpandaman],&#32;2026-12-17</span>",
    "date__precision": "1",
    "confirmed by": "djpandaman"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 32",
+   "page": "Voltage-glitch unlock: the A100 identity route",
+   "confirmed_by": "celex3735",
+   "date": "2026-12-29",
+   "cards": "10 GB",
+   "result": "Reproduced",
+   "numbers": "A 10 GB card with 40 GB, 110 SMs and PCIe Gen4 from older tools, converted to an A100 40GB with the 10 GB flow of the CiMP tool",
+   "notes": "Confirms the conversion of a 10 GB card to the A100 40GB identity and VBIOS, first reported by @ghostinthedatacenter_87281. '\"`UNIQ--templatestyles-00000009-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1534501623471145011/1577775873673797693 @ghostinthedatacenter_87281],&#32;2026-12-02</span> On 12-28 they wrote that they had fully converted their two before selling them (tool not named). '\"`UNIQ--templatestyles-0000000B-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1587242697964388466 @ghostinthedatacenter_87281],&#32;2026-12-28</span> @celex3735: \"I successfully converted my 170hx cmp 10GB/40GB to an A100 40GB\", on a card that already had the memory and PCIe Gen4 unlocks from another tool. The SM count, ECC and NVLink after the conversion were not posted. '\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1586111263321227295 @celex3735],&#32;2026-12-25</span><br />'\"`UNIQ--templatestyles-0000000D-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1587165103177080876 @celex3735],&#32;2026-12-28</span><br />'\"`UNIQ--templatestyles-0000000E-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1587504922440634421 @celex3735],&#32;2026-12-29</span>",
+   "date__precision": "1",
+   "confirmed by": "celex3735"
+  },
+  {
+   "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 33",
+   "page": "Voltage-glitch unlock: the A100 identity route",
+   "confirmed_by": "simple98.",
+   "date": "2026-12-23",
+   "cards": "8 GB",
+   "result": "Reproduced",
+   "numbers": "A card on the A100 80GB VBIOS running on a Supermicro X11SSH-F, whose limit of 128 GB above 4 GB is 32 MiB too small without the how-to",
+   "notes": "Confirms the 64 MiB BAR1 GRUB how-to for boards that cannot map the 128 GB BAR1 of the A100 VBIOS, first posted by @mrpec on the clean room server. '\"`UNIQ--templatestyles-0000000A-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1520424135245693040/1571932068181577919/1575167071971704923 @mrpec],&#32;2026-11-25&#32;(CMP 170hx Clean Room Discussion server)</span> @simple98.'s first converted card did not fit on their test board. @lia_oc passed on the how-to, and an hour later the card was finished on the same board: \"saved me a big headache on setting up a 2nd board\". '\"`UNIQ--templatestyles-0000000C-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1585251710618570805 @simple98.],&#32;2026-12-23</span><br />'\"`UNIQ--templatestyles-0000000D-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1585268383560241272 @lia_oc],&#32;2026-12-23</span><br />'\"`UNIQ--templatestyles-0000000E-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1585268407383888049 @lia_oc],&#32;2026-12-23</span><br />'\"`UNIQ--templatestyles-0000000F-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1585269530224234648 @simple98.],&#32;2026-12-23</span><br />'\"`UNIQ--templatestyles-00000010-QINU`\"'<span class=\"cmpw-source\">Source: [https://discord.com/channels/1518634379604136178/1518692084729511967/1585283174445879357 @simple98.],&#32;2026-12-23</span>",
+   "date__precision": "1",
+   "confirmed by": "simple98."
   },
   {
    "pagetitle": "Voltage-glitch unlock (GA100VFI)/Confirmation 4",
